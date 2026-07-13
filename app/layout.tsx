@@ -10,10 +10,10 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: "afy portofolio",
+  title: "AFY Portofolio",
   description: "Portfolio of Alif Fajdhan Yudhistiro, an Informatics Engineering Student and Fullstack Web Developer focusing on AI-Assisted Development.",
   openGraph: {
-    title: "afy portofolio",
+    title: "AFY Portofolio",
     description: "Informatics Engineering Student | Fullstack Web Developer | AI-Assisted Development",
     url: "https://alif-portfolio.vercel.app",
     siteName: "Alif Portfolio",
