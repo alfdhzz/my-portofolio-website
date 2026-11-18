@@ -7,6 +7,14 @@ import Image from "next/image";
 
 const projects = [
   {
+    title: "OpenSky Weather",
+    description: "A modern, real-time weather forecasting web application featuring 24-hour predictions, 5-day forecasts, atmospheric metrics, and dynamic weather condition updates.",
+    image: "/project-opensky.png",
+    tags: ["React", "Next.js", "Tailwind CSS", "API"],
+    liveUrl: "https://opensky-weather.vercel.app",
+    githubUrl: "https://github.com/alfdhzz"
+  },
+  {
     title: "Taktis Digital",
     description: "A modern digital agency landing page offering company profile development, custom web applications, and scalable IT project solutions built with clean code and high performance.",
     image: "/project-taktis.png",
