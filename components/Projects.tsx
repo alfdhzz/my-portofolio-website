@@ -7,6 +7,22 @@ import Image from "next/image";
 
 const projects = [
   {
+    title: "Taktis Digital",
+    description: "A modern digital agency landing page offering company profile development, custom web applications, and scalable IT project solutions built with clean code and high performance.",
+    image: "/project-taktis.png",
+    tags: ["React", "Next.js", "Tailwind CSS"],
+    liveUrl: "https://www.taktisdigital.my.id",
+    githubUrl: "https://github.com/alfdhzz"
+  },
+  {
+    title: "Ngaji Yuk! - SDI Labschool Bani Saleh",
+    description: "An educational platform for Quran learning and Tahfidz memorization tracking at SD Islam Labschool Bani Saleh, featuring automated report cards and structured daily monitoring.",
+    image: "/project-ngajiyuk.png",
+    tags: ["PHP", "MySQL", "JavaScript"],
+    liveUrl: "https://ngajiyuk.sdilbanisalehsetu.com",
+    githubUrl: "https://github.com/alfdhzz"
+  },
+  {
     title: "PT Alberio Pratama Abadi",
     description: "A modern, responsive corporate website built for PT Alberio Pratama Abadi, featuring a custom welcome screen, company profile, and dark/light mode support.",
     image: "/project-alberio.png",
