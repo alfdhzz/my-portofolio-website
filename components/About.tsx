@@ -15,9 +15,9 @@ export default function About() {
           className="mb-12 text-center"
         >
           <h2 className="text-3xl md:text-4xl font-bold mb-4">
-            About <span className="text-primary">Me</span>
+            About <span className="text-palette-gradient">Me</span>
           </h2>
-          <div className="w-20 h-1 bg-primary mx-auto rounded-full"></div>
+          <div className="w-20 h-1 bg-palette-bar mx-auto rounded-full"></div>
         </motion.div>
 
         <div className="flex flex-col lg:flex-row gap-12 items-center">
@@ -41,7 +41,7 @@ export default function About() {
               I am highly driven to grow, collaborate, and contribute to impactful projects as a future fullstack web developer.
             </p>
             
-            <div className="inline-flex items-center gap-2 mt-4 px-4 py-2 bg-white/5 backdrop-blur-sm text-primary font-medium rounded-lg border border-white/10 shadow-sm">
+            <div className="inline-flex items-center gap-2 mt-4 px-4 py-2 bg-card-bg backdrop-blur-sm text-primary font-medium rounded-lg border border-card-border shadow-sm">
               <Rocket size={18} />
               Open to internships & collaborations
             </div>
@@ -73,7 +73,7 @@ export default function About() {
             ].map((item, idx) => (
               <div
                 key={idx}
-                className={`p-6 bg-white/5 backdrop-blur-md border border-white/10 rounded-2xl hover:border-primary/50 hover:bg-white/10 hover:shadow-[0_0_20px_rgba(217,199,163,0.15)] transition-all group ${
+                className={`p-6 bg-card-bg backdrop-blur-md border border-card-border rounded-2xl hover:border-primary/50 hover:shadow-[0_0_20px_var(--shadow-color)] transition-all group ${
                   idx === 2 ? "sm:col-span-2 lg:col-span-1" : ""
                 }`}
               >

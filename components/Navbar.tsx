@@ -31,7 +31,7 @@ export default function Navbar() {
     <header
       className={`fixed top-0 w-full z-50 transition-all duration-300 ${
         scrolled
-          ? "bg-background/40 backdrop-blur-xl shadow-sm py-3"
+          ? "bg-background/70 backdrop-blur-xl border-b border-border-color shadow-sm py-3"
           : "bg-transparent py-5"
       }`}
     >
@@ -40,7 +40,7 @@ export default function Navbar() {
           href="#home"
           className="text-2xl font-black tracking-tighter group flex items-center"
         >
-          <span className="text-transparent bg-clip-text bg-gradient-to-r from-foreground to-primary group-hover:opacity-80 transition-opacity">
+          <span className="text-palette-gradient group-hover:opacity-80 transition-opacity">
             AFY<span className="text-primary">.</span>
           </span>
         </Link>
@@ -60,7 +60,7 @@ export default function Navbar() {
           <ThemeToggle />
           <a
             href="#contact"
-            className="px-6 py-2.5 text-base font-medium text-background bg-primary hover:bg-primary-light rounded-full transition-colors shadow-[0_0_15px_rgba(217,199,163,0.3)]"
+            className="px-6 py-2.5 text-base font-medium text-background bg-palette-gradient hover:opacity-90 rounded-full transition-all shadow-[0_0_20px_var(--shadow-color)]"
           >
             Hire Me
           </a>
@@ -102,7 +102,7 @@ export default function Navbar() {
               <a
                 href="#contact"
                 onClick={() => setIsOpen(false)}
-                className="inline-flex justify-center px-6 py-3 mt-2 text-base font-medium text-background bg-primary hover:bg-primary-light rounded-full shadow-[0_0_15px_rgba(217,199,163,0.3)]"
+                className="inline-flex justify-center px-6 py-3 mt-2 text-base font-medium text-background bg-palette-gradient hover:opacity-90 rounded-full shadow-[0_0_20px_var(--shadow-color)]"
               >
                 Hire Me
               </a>

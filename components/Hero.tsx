@@ -10,8 +10,8 @@ export default function Hero() {
       className="min-h-screen flex items-center justify-center pt-20 pb-12 relative overflow-hidden"
     >
       {/* Background decoration */}
-      <div className="absolute top-1/4 left-1/4 w-72 h-72 bg-white/5 rounded-full blur-3xl -z-10"></div>
-      <div className="absolute bottom-1/4 right-1/4 w-96 h-96 bg-primary/10 rounded-full blur-3xl -z-10"></div>
+      <div className="absolute top-1/4 left-1/4 w-72 h-72 bg-[#696969]/20 rounded-full blur-3xl -z-10"></div>
+      <div className="absolute bottom-1/4 right-1/4 w-96 h-96 bg-[#A8A8A8]/15 rounded-full blur-3xl -z-10"></div>
 
       <div className="container mx-auto px-6 md:px-12 flex flex-col md:flex-row items-center gap-12 z-10">
         <div className="flex-1 text-center md:text-left">
@@ -25,7 +25,7 @@ export default function Hero() {
             </h2>
             <h1 className="text-4xl sm:text-5xl md:text-7xl font-extrabold tracking-tight mb-4 text-foreground">
               Alif Fajdhan <br className="hidden md:block" />
-              <span className="text-transparent bg-clip-text bg-gradient-to-r from-primary to-foreground">
+              <span className="text-palette-gradient">
                 Yudhistiro
               </span>
             </h1>
@@ -48,7 +48,7 @@ export default function Hero() {
           >
             <a
               href="#projects"
-              className="w-full sm:w-auto px-8 py-3.5 flex items-center justify-center gap-2 text-background bg-primary hover:bg-primary-light rounded-full font-medium transition-all shadow-[0_0_20px_rgba(217,199,163,0.3)] group"
+              className="w-full sm:w-auto px-8 py-3.5 flex items-center justify-center gap-2 text-background bg-palette-gradient hover:opacity-90 rounded-full font-medium transition-all shadow-[0_0_24px_var(--shadow-color)] group"
             >
               View My Work
               <ArrowRight size={18} className="group-hover:translate-x-1 transition-transform" />
@@ -57,7 +57,7 @@ export default function Hero() {
               href="/cv.pdf"
               target="_blank"
               rel="noopener noreferrer"
-              className="w-full sm:w-auto px-8 py-3.5 flex items-center justify-center gap-2 text-foreground bg-white/5 border border-white/20 hover:bg-white/10 hover:border-primary/50 rounded-full font-medium transition-all backdrop-blur-sm group"
+              className="w-full sm:w-auto px-8 py-3.5 flex items-center justify-center gap-2 text-foreground bg-card-bg border border-card-border hover:border-primary/50 rounded-full font-medium transition-all backdrop-blur-sm group"
             >
               <Download size={18} className="group-hover:-translate-y-1 transition-transform" />
               Download CV
@@ -74,10 +74,10 @@ export default function Hero() {
           {/* Profile Image */}
           <div className="relative w-56 h-56 sm:w-64 sm:h-64 md:w-80 md:h-80 xl:w-96 xl:h-96">
             {/* Glowing effect behind the image */}
-            <div className="absolute inset-0 bg-gradient-to-br from-primary/40 to-transparent rounded-full blur-2xl animate-pulse"></div>
+            <div className="absolute inset-0 bg-gradient-to-br from-[#A8A8A8]/35 via-[#696969]/20 to-transparent rounded-full blur-2xl animate-pulse"></div>
             
             {/* Image container */}
-            <div className="absolute inset-2 rounded-full border border-white/20 overflow-hidden bg-background/50 backdrop-blur-sm shadow-[0_0_30px_rgba(217,199,163,0.15)] relative group">
+            <div className="absolute inset-2 rounded-full border border-card-border overflow-hidden bg-card-bg backdrop-blur-sm shadow-[0_0_30px_var(--shadow-color)] relative group">
               <img 
                 src="/profile-alif.jpeg" 
                 alt="Alif Fajdhan Yudhistiro"

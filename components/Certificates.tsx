@@ -37,9 +37,9 @@ export default function Certificates() {
           className="mb-12 text-center"
         >
           <h2 className="text-3xl md:text-4xl font-bold mb-4">
-            My <span className="text-primary">Certificates</span>
+            My <span className="text-palette-gradient">Certificates</span>
           </h2>
-          <div className="w-20 h-1 bg-primary mx-auto rounded-full"></div>
+          <div className="w-20 h-1 bg-palette-bar mx-auto rounded-full"></div>
         </motion.div>
 
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 max-w-5xl mx-auto">
@@ -50,7 +50,7 @@ export default function Certificates() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, margin: "-100px" }}
               transition={{ duration: 0.5, delay: idx * 0.1 }}
-              className="bg-card-bg border border-card-border p-6 rounded-2xl flex flex-col items-center text-center hover:border-primary/50 hover:-translate-y-1 transition-all group shadow-sm hover:shadow-[0_8px_30px_rgba(217,199,163,0.15)]"
+              className="bg-card-bg backdrop-blur-md border border-card-border p-6 rounded-2xl flex flex-col items-center text-center hover:border-primary/50 hover:-translate-y-1 transition-all group shadow-sm hover:shadow-[0_8px_30px_var(--shadow-color)]"
             >
               <div className="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center text-primary mb-6 group-hover:scale-110 transition-transform">
                 <Award size={32} />

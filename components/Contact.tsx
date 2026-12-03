@@ -35,7 +35,7 @@ export default function Contact() {
 
   return (
     <section id="contact" className="py-20 relative overflow-hidden">
-      <div className="absolute top-1/2 right-0 w-96 h-96 bg-primary/10 rounded-full blur-3xl -z-10 transform translate-x-1/2 -translate-y-1/2"></div>
+      <div className="absolute top-1/2 right-0 w-96 h-96 bg-[#696969]/15 rounded-full blur-3xl -z-10 transform translate-x-1/2 -translate-y-1/2"></div>
       
       <div className="container mx-auto px-6 md:px-12">
         <motion.div
@@ -46,9 +46,9 @@ export default function Contact() {
           className="mb-12 text-center"
         >
           <h2 className="text-3xl md:text-4xl font-bold mb-4">
-            Get in <span className="text-primary">Touch</span>
+            Get in <span className="text-palette-gradient">Touch</span>
           </h2>
-          <div className="w-20 h-1 bg-primary mx-auto rounded-full"></div>
+          <div className="w-20 h-1 bg-palette-bar mx-auto rounded-full"></div>
           <p className="mt-6 text-text-secondary max-w-lg mx-auto font-light">
             I'm currently open for internships, freelance projects, and collaborations. Let's discuss how I can help bring your ideas to life!
           </p>
@@ -63,7 +63,7 @@ export default function Contact() {
             className="flex-1 space-y-8"
           >
             <div className="flex items-start gap-4">
-              <div className="p-4 bg-white/5 backdrop-blur-md border border-white/10 text-primary rounded-xl">
+              <div className="p-4 bg-card-bg backdrop-blur-md border border-card-border text-primary rounded-xl">
                 <Mail size={24} />
               </div>
               <div>
@@ -75,7 +75,7 @@ export default function Contact() {
             </div>
             
             <div className="flex items-start gap-4">
-              <div className="p-4 bg-white/5 backdrop-blur-md border border-white/10 text-primary rounded-xl">
+              <div className="p-4 bg-card-bg backdrop-blur-md border border-card-border text-primary rounded-xl">
                 <Phone size={24} />
               </div>
               <div>
@@ -92,7 +92,7 @@ export default function Contact() {
             </div>
             
             <div className="flex items-start gap-4">
-              <div className="p-4 bg-white/5 backdrop-blur-md border border-white/10 text-primary rounded-xl">
+              <div className="p-4 bg-card-bg backdrop-blur-md border border-card-border text-primary rounded-xl">
                 <MapPin size={24} />
               </div>
               <div>
@@ -110,7 +110,7 @@ export default function Contact() {
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true, margin: "-100px" }}
             transition={{ duration: 0.5, delay: 0.4 }}
-            className="flex-[1.5] bg-white/5 backdrop-blur-xl border border-white/10 p-6 sm:p-8 rounded-2xl shadow-xl relative"
+            className="flex-[1.5] bg-card-bg backdrop-blur-xl border border-card-border p-6 sm:p-8 rounded-2xl shadow-xl relative"
           >
             {/* FormSubmit Config */}
             <input type="hidden" name="_subject" value="New message from your Portfolio Website!" />
@@ -125,7 +125,7 @@ export default function Contact() {
                   id="name"
                   name="name"
                   required
-                  className="w-full px-4 py-3 rounded-xl border border-white/10 bg-white/5 backdrop-blur-sm focus:outline-none focus:ring-2 focus:ring-primary/50 focus:border-primary transition-all text-foreground placeholder:text-text-secondary/50"
+                  className="w-full px-4 py-3 rounded-xl border border-card-border bg-background/40 backdrop-blur-sm focus:outline-none focus:ring-2 focus:ring-primary/40 focus:border-primary transition-all text-foreground placeholder:text-text-secondary/60"
                   placeholder="John Doe"
                 />
               </div>
@@ -136,7 +136,7 @@ export default function Contact() {
                   id="email"
                   name="email"
                   required
-                  className="w-full px-4 py-3 rounded-xl border border-white/10 bg-white/5 backdrop-blur-sm focus:outline-none focus:ring-2 focus:ring-primary/50 focus:border-primary transition-all text-foreground placeholder:text-text-secondary/50"
+                  className="w-full px-4 py-3 rounded-xl border border-card-border bg-background/40 backdrop-blur-sm focus:outline-none focus:ring-2 focus:ring-primary/40 focus:border-primary transition-all text-foreground placeholder:text-text-secondary/60"
                   placeholder="john@example.com"
                 />
               </div>
@@ -149,7 +149,7 @@ export default function Contact() {
                 id="subject"
                 name="topic"
                 required
-                className="w-full px-4 py-3 rounded-xl border border-white/10 bg-white/5 backdrop-blur-sm focus:outline-none focus:ring-2 focus:ring-primary/50 focus:border-primary transition-all text-foreground placeholder:text-text-secondary/50"
+                className="w-full px-4 py-3 rounded-xl border border-card-border bg-background/40 backdrop-blur-sm focus:outline-none focus:ring-2 focus:ring-primary/40 focus:border-primary transition-all text-foreground placeholder:text-text-secondary/60"
                 placeholder="How can I help you?"
               />
             </div>
@@ -161,7 +161,7 @@ export default function Contact() {
                 name="message"
                 required
                 rows={5}
-                className="w-full px-4 py-3 rounded-xl border border-white/10 bg-white/5 backdrop-blur-sm focus:outline-none focus:ring-2 focus:ring-primary/50 focus:border-primary transition-all text-foreground resize-none placeholder:text-text-secondary/50"
+                className="w-full px-4 py-3 rounded-xl border border-card-border bg-background/40 backdrop-blur-sm focus:outline-none focus:ring-2 focus:ring-primary/40 focus:border-primary transition-all text-foreground resize-none placeholder:text-text-secondary/60"
                 placeholder="Write your message here..."
               ></textarea>
             </div>
@@ -169,8 +169,8 @@ export default function Contact() {
             <button
               type="submit"
               disabled={isSubmitting}
-              className={`w-full sm:w-auto px-8 py-3.5 flex items-center justify-center gap-2 text-background rounded-xl font-medium transition-all shadow-[0_0_15px_rgba(217,199,163,0.3)] group ${
-                isSuccess ? "bg-green-500 hover:bg-green-600" : "bg-primary hover:bg-primary-light"
+              className={`w-full sm:w-auto px-8 py-3.5 flex items-center justify-center gap-2 text-background rounded-xl font-medium transition-all shadow-[0_0_20px_var(--shadow-color)] group cursor-pointer ${
+                isSuccess ? "bg-green-500 hover:bg-green-600 text-white" : "bg-palette-gradient hover:opacity-90"
               } ${isSubmitting ? "opacity-70 cursor-not-allowed" : ""}`}
             >
               {isSubmitting ? (

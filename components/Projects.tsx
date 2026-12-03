@@ -84,9 +84,9 @@ export default function Projects() {
           className="mb-12 text-center"
         >
           <h2 className="text-3xl md:text-4xl font-bold mb-4">
-            Featured <span className="text-primary">Projects</span>
+            Featured <span className="text-palette-gradient">Projects</span>
           </h2>
-          <div className="w-20 h-1 bg-primary mx-auto rounded-full"></div>
+          <div className="w-20 h-1 bg-palette-bar mx-auto rounded-full"></div>
         </motion.div>
 
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
@@ -97,7 +97,7 @@ export default function Projects() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, margin: "-100px" }}
               transition={{ duration: 0.5, delay: idx * 0.1 }}
-              className="bg-card-bg border border-card-border shadow-sm rounded-2xl overflow-hidden hover:border-primary/50 hover:-translate-y-1 hover:shadow-[0_8px_30px_rgba(217,199,163,0.2)] transition-all duration-300 group flex flex-col"
+              className="bg-card-bg backdrop-blur-md border border-card-border shadow-sm rounded-2xl overflow-hidden hover:border-primary/50 hover:-translate-y-1 hover:shadow-[0_8px_30px_var(--shadow-color)] transition-all duration-300 group flex flex-col"
             >
               <div className="relative h-48 overflow-hidden bg-black/20">
                 <div className="absolute inset-0 bg-primary/20 group-hover:bg-transparent transition-colors z-10 mix-blend-overlay" />
@@ -154,7 +154,7 @@ export default function Projects() {
             href="https://github.com/alfdhzz"
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-center gap-2 px-6 py-3 bg-white/5 backdrop-blur-sm border border-primary/50 text-primary hover:bg-primary hover:text-background hover:shadow-[0_0_15px_rgba(217,199,163,0.3)] font-medium rounded-full transition-all"
+            className="inline-flex items-center gap-2 px-6 py-3 bg-card-bg backdrop-blur-sm border border-card-border text-primary hover:bg-palette-gradient hover:text-background hover:border-transparent hover:shadow-[0_0_20px_var(--shadow-color)] font-medium rounded-full transition-all"
           >
             View More on GitHub
             <ExternalLink size={18} />

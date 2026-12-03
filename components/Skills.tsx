@@ -69,9 +69,9 @@ export default function Skills() {
           className="mb-12 text-center"
         >
           <h2 className="text-3xl md:text-4xl font-bold mb-4">
-            My <span className="text-transparent bg-clip-text bg-gradient-to-r from-primary via-primary-light to-accent">Skills</span>
+            My <span className="text-palette-gradient">Skills</span>
           </h2>
-          <div className="w-20 h-1 bg-primary mx-auto rounded-full"></div>
+          <div className="w-20 h-1 bg-palette-bar mx-auto rounded-full"></div>
         </motion.div>
 
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
@@ -82,7 +82,7 @@ export default function Skills() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, margin: "-100px" }}
               transition={{ duration: 0.5, delay: idx * 0.1 }}
-              className="bg-white/5 backdrop-blur-md border border-white/10 p-6 sm:p-8 rounded-2xl hover:shadow-[0_0_20px_rgba(217,199,163,0.15)] hover:bg-white/10 hover:border-primary/50 transition-all"
+              className="bg-card-bg backdrop-blur-md border border-card-border p-6 sm:p-8 rounded-2xl hover:shadow-[0_0_24px_var(--shadow-color)] hover:border-primary/50 transition-all"
             >
               <h3 className="text-2xl font-semibold mb-6 text-foreground text-center">
                 {skillGroup.category}
@@ -93,7 +93,7 @@ export default function Skills() {
                   return (
                     <span
                       key={itemIdx}
-                      className="flex items-center gap-2 px-4 py-2 bg-primary/10 text-primary text-sm font-medium rounded-lg border border-primary/30 hover:bg-primary/20 hover:scale-105 hover:shadow-[0_4px_12px_rgba(128,14,19,0.15)] dark:hover:shadow-[0_4px_12px_rgba(217,199,163,0.15)] transition-all duration-300 cursor-default"
+                      className="flex items-center gap-2 px-4 py-2 bg-primary/10 text-primary text-sm font-medium rounded-lg border border-primary/25 hover:bg-primary/20 hover:scale-105 hover:shadow-[0_4px_12px_var(--shadow-color)] transition-all duration-300 cursor-default"
                     >
                       <Icon className="text-lg" />
                       {item.name}
