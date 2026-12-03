@@ -2,7 +2,11 @@
 
 import { useState } from "react";
 import { motion } from "framer-motion";
-import { Mail, MapPin, Phone, Send } from "lucide-react";
+import { Mail, MapPin, Send, ArrowUpRight } from "lucide-react";
+import { FaWhatsapp } from "react-icons/fa";
+
+const WHATSAPP_COLLAB_URL =
+  "https://wa.me/6287804054071?text=Halo%20Alif%2C%20saya%20tertarik%20untuk%20mengajak%20kerja%20sama%20%2F%20kolaborasi%20project.";
 
 export default function Contact() {
   const [isSubmitting, setIsSubmitting] = useState(false);
@@ -76,18 +80,22 @@ export default function Contact() {
             
             <div className="flex items-start gap-4">
               <div className="p-4 bg-card-bg backdrop-blur-md border border-card-border text-primary rounded-xl">
-                <Phone size={24} />
+                <FaWhatsapp size={24} />
               </div>
               <div>
-                <h3 className="text-lg font-semibold text-foreground mb-1">Phone</h3>
+                <h3 className="text-lg font-semibold text-foreground mb-1">WhatsApp (Collaboration)</h3>
                 <a 
-                  href="https://wa.me/6287804054071" 
+                  href={WHATSAPP_COLLAB_URL}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="text-text-secondary hover:text-primary transition-colors font-light flex items-center gap-2"
+                  className="text-text-secondary hover:text-primary transition-colors font-light inline-flex items-center gap-1.5 group"
                 >
-                  +62 878-0405-4071
+                  0878-0405-4071
+                  <ArrowUpRight size={15} className="opacity-70 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" />
                 </a>
+                <p className="text-xs text-text-secondary/80 mt-1 font-light">
+                  Fast response for project inquiries & collaborations
+                </p>
               </div>
             </div>
             
@@ -101,6 +109,19 @@ export default function Contact() {
                   Bekasi, West Java, Indonesia
                 </p>
               </div>
+            </div>
+
+            <div className="pt-2">
+              <a
+                href={WHATSAPP_COLLAB_URL}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-6 py-3.5 rounded-xl bg-palette-gradient text-background font-medium hover:opacity-90 transition-all shadow-[0_0_20px_var(--shadow-color)] group"
+              >
+                <FaWhatsapp size={20} />
+                Collaborate via WhatsApp
+                <ArrowUpRight size={18} className="group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" />
+              </a>
             </div>
           </motion.div>
 

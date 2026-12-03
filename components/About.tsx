@@ -2,6 +2,7 @@
 
 import { motion } from "framer-motion";
 import { Code, Server, Cpu, Rocket } from "lucide-react";
+import { FaWhatsapp } from "react-icons/fa";
 
 export default function About() {
   return (
@@ -41,9 +42,20 @@ export default function About() {
               I am highly driven to grow, collaborate, and contribute to impactful projects as a future fullstack web developer.
             </p>
             
-            <div className="inline-flex items-center gap-2 mt-4 px-4 py-2 bg-card-bg backdrop-blur-sm text-primary font-medium rounded-lg border border-card-border shadow-sm">
-              <Rocket size={18} />
-              Open to internships & collaborations
+            <div className="flex flex-wrap items-center gap-3 mt-4">
+              <div className="inline-flex items-center gap-2 px-4 py-2 bg-card-bg backdrop-blur-sm text-primary font-medium rounded-lg border border-card-border shadow-sm text-base">
+                <Rocket size={18} />
+                Open to internships & collaborations
+              </div>
+              <a
+                href="https://wa.me/6287804054071?text=Halo%20Alif%2C%20saya%20tertarik%20untuk%20mengajak%20kerja%20sama%20%2F%20kolaborasi%20project."
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-2 px-4 py-2 bg-palette-gradient text-background font-medium rounded-lg hover:opacity-90 transition-all shadow-[0_0_16px_var(--shadow-color)] text-base"
+              >
+                <FaWhatsapp size={18} />
+                WhatsApp: 0878-0405-4071
+              </a>
             </div>
           </motion.div>
 

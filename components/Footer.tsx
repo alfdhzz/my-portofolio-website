@@ -1,5 +1,5 @@
 import { Mail } from "lucide-react";
-import { FaGithub, FaLinkedin, FaInstagram, FaTiktok } from "react-icons/fa";
+import { FaGithub, FaLinkedin, FaInstagram, FaTiktok, FaWhatsapp } from "react-icons/fa";
 
 export default function Footer() {
   const currentYear = new Date().getFullYear();
@@ -51,6 +51,15 @@ export default function Footer() {
               className="p-2 text-text-secondary hover:text-primary hover:bg-primary/10 rounded-full transition-all"
             >
               <FaTiktok size={20} />
+            </a>
+            <a
+              href="https://wa.me/6287804054071?text=Halo%20Alif%2C%20saya%20tertarik%20untuk%20mengajak%20kerja%20sama%20%2F%20kolaborasi%20project."
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="WhatsApp Collaboration"
+              className="p-2 text-text-secondary hover:text-primary hover:bg-primary/10 rounded-full transition-all"
+            >
+              <FaWhatsapp size={20} />
             </a>
             <a
               href="mailto:liipp1017@gmail.com"
