@@ -30,11 +30,11 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="id" className={`${inter.variable} antialiased scroll-smooth`} suppressHydrationWarning>
-      <body suppressHydrationWarning className="min-h-screen bg-background text-foreground flex flex-col font-sans transition-colors duration-300">
+    <html lang="id" className={`${inter.variable} antialiased scroll-smooth overflow-x-hidden`} suppressHydrationWarning>
+      <body suppressHydrationWarning className="min-h-screen bg-background text-foreground flex flex-col font-sans transition-colors duration-300 overflow-x-hidden">
         <ThemeProvider attribute="class" defaultTheme="dark" enableSystem={false}>
           <Navbar />
-          <main className="flex-grow">{children}</main>
+          <main className="flex-grow overflow-x-hidden">{children}</main>
           <Footer />
         </ThemeProvider>
       </body>

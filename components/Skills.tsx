@@ -59,7 +59,7 @@ const skills = [
 
 export default function Skills() {
   return (
-    <section id="skills" className="py-20 relative">
+    <section id="skills" className="py-20 relative overflow-hidden">
       <div className="container mx-auto px-6 md:px-12">
         <motion.div
           initial={{ opacity: 0, y: 20 }}
@@ -82,7 +82,7 @@ export default function Skills() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, margin: "-100px" }}
               transition={{ duration: 0.5, delay: idx * 0.1 }}
-              className="bg-white/5 backdrop-blur-md border border-white/10 p-8 rounded-2xl hover:shadow-[0_0_20px_rgba(217,199,163,0.15)] hover:bg-white/10 hover:border-primary/50 transition-all"
+              className="bg-white/5 backdrop-blur-md border border-white/10 p-6 sm:p-8 rounded-2xl hover:shadow-[0_0_20px_rgba(217,199,163,0.15)] hover:bg-white/10 hover:border-primary/50 transition-all"
             >
               <h3 className="text-2xl font-semibold mb-6 text-foreground text-center">
                 {skillGroup.category}

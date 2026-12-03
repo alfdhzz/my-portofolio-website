@@ -110,7 +110,7 @@ export default function Contact() {
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true, margin: "-100px" }}
             transition={{ duration: 0.5, delay: 0.4 }}
-            className="flex-[1.5] bg-white/5 backdrop-blur-xl border border-white/10 p-8 rounded-2xl shadow-xl relative"
+            className="flex-[1.5] bg-white/5 backdrop-blur-xl border border-white/10 p-6 sm:p-8 rounded-2xl shadow-xl relative"
           >
             {/* FormSubmit Config */}
             <input type="hidden" name="_subject" value="New message from your Portfolio Website!" />

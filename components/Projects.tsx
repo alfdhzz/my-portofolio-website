@@ -7,6 +7,30 @@ import Image from "next/image";
 
 const projects = [
   {
+    title: "Coffee Space POS",
+    description: "A modern web-based Point of Sale (POS) and cash drawer management system for coffee shops, featuring smart shorthand search, custom coffee modifiers, and shift Z-reports.",
+    image: "/project-coffespace.png",
+    tags: ["JavaScript", "Vite", "Tailwind CSS"],
+    liveUrl: "https://coffespace-pos.vercel.app",
+    githubUrl: "https://github.com/alfdhzz/coffespace-pos"
+  },
+  {
+    title: "Naka Weding",
+    description: "An interactive digital wedding invitation platform crafted with an airy architectural aesthetic, featuring personalized guest greetings, event schedules, gallery, digital gifts, and RSVP.",
+    image: "/project-nakaweding.png",
+    tags: ["HTML5", "JavaScript", "Tailwind CSS"],
+    liveUrl: "https://naka-weding.vercel.app",
+    githubUrl: "https://github.com/alfdhzz/naka-weding"
+  },
+  {
+    title: "ErgoVision AI",
+    description: "A real-time sitting posture and eye-strain monitoring web application powered by Computer Vision, featuring front/side slouch detection, dynamic ergonomic scoring, and privacy-first processing.",
+    image: "/project-ergovision.png",
+    tags: ["Python", "FastAPI", "YOLOv11", "OpenCV"],
+    liveUrl: "https://ergovision-ai-beige.vercel.app",
+    githubUrl: "https://github.com/alfdhzz/ergovision-ai"
+  },
+  {
     title: "OpenSky Weather",
     description: "A modern, real-time weather forecasting web application featuring 24-hour predictions, 5-day forecasts, atmospheric metrics, and dynamic weather condition updates.",
     image: "/project-opensky.png",
@@ -45,20 +69,12 @@ const projects = [
     tags: ["React", "Next.js", "Tailwind CSS", "Supabase"],
     liveUrl: "https://sports-garage-ecommerce.vercel.app/",
     githubUrl: "https://github.com/alfdhzz"
-  },
-  {
-    title: "Nusantara Digital Cashier",
-    description: "A comprehensive point-of-sale and inventory management system with real-time margin calculations, CRUD operations, and formatted IDR outputs.",
-    image: "/project-cashier.png",
-    tags: ["PHP", "MySQL", "Tailwind CSS"],
-    liveUrl: "https://nusantara-digital-cashier.vercel.app/",
-    githubUrl: "https://github.com/alfdhzz"
   }
 ];
 
 export default function Projects() {
   return (
-    <section id="projects" className="py-20 relative">
+    <section id="projects" className="py-20 relative overflow-hidden">
       <div className="container mx-auto px-6 md:px-12">
         <motion.div
           initial={{ opacity: 0, y: 20 }}

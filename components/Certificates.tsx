@@ -27,7 +27,7 @@ const certificates = [
 
 export default function Certificates() {
   return (
-    <section id="certificates" className="py-20 relative bg-black/5 dark:bg-white/5">
+    <section id="certificates" className="py-20 relative overflow-hidden bg-black/5 dark:bg-white/5">
       <div className="container mx-auto px-6 md:px-12">
         <motion.div
           initial={{ opacity: 0, y: 20 }}

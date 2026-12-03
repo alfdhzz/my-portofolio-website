@@ -5,7 +5,7 @@ import { Code, Server, Cpu, Rocket } from "lucide-react";
 
 export default function About() {
   return (
-    <section id="about" className="py-20 relative">
+    <section id="about" className="py-20 relative overflow-hidden">
       <div className="container mx-auto px-6 md:px-12">
         <motion.div
           initial={{ opacity: 0, y: 20 }}
@@ -73,7 +73,9 @@ export default function About() {
             ].map((item, idx) => (
               <div
                 key={idx}
-                className="p-6 bg-white/5 backdrop-blur-md border border-white/10 rounded-2xl hover:border-primary/50 hover:bg-white/10 hover:shadow-[0_0_20px_rgba(217,199,163,0.15)] transition-all group"
+                className={`p-6 bg-white/5 backdrop-blur-md border border-white/10 rounded-2xl hover:border-primary/50 hover:bg-white/10 hover:shadow-[0_0_20px_rgba(217,199,163,0.15)] transition-all group ${
+                  idx === 2 ? "sm:col-span-2 lg:col-span-1" : ""
+                }`}
               >
                 {item.icon}
                 <h3 className="text-xl font-bold text-foreground mb-2">{item.title}</h3>

@@ -23,7 +23,7 @@ export default function Hero() {
             <h2 className="text-primary font-semibold tracking-widest mb-3 uppercase text-sm">
               Hello, I'm
             </h2>
-            <h1 className="text-5xl md:text-7xl font-extrabold tracking-tight mb-4 text-foreground">
+            <h1 className="text-4xl sm:text-5xl md:text-7xl font-extrabold tracking-tight mb-4 text-foreground">
               Alif Fajdhan <br className="hidden md:block" />
               <span className="text-transparent bg-clip-text bg-gradient-to-r from-primary to-foreground">
                 Yudhistiro
@@ -72,7 +72,7 @@ export default function Hero() {
           className="flex-1 flex justify-center md:justify-end relative"
         >
           {/* Profile Image */}
-          <div className="relative w-64 h-64 md:w-80 md:h-80 xl:w-96 xl:h-96">
+          <div className="relative w-56 h-56 sm:w-64 sm:h-64 md:w-80 md:h-80 xl:w-96 xl:h-96">
             {/* Glowing effect behind the image */}
             <div className="absolute inset-0 bg-gradient-to-br from-primary/40 to-transparent rounded-full blur-2xl animate-pulse"></div>
             
