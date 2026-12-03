@@ -18,7 +18,7 @@ export default function Footer() {
             AFY<span className="text-text-secondary">.</span>
           </span>
           <span className="hidden sm:inline-block h-3.5 w-px bg-border-color" />
-          <p className="font-mono text-xs text-text-secondary">
+          <p className="text-xs text-text-secondary">
             © {currentYear} Alif Fajdhan Yudhistiro — Bekasi, Indonesia
           </p>
         </div>

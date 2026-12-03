@@ -14,31 +14,22 @@ export default function Hero() {
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-10 items-center">
           {/* Editorial Copy Column */}
           <div className="lg:col-span-7">
-            <motion.div
+            <motion.p
               initial={{ opacity: 0, y: 16 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.45 }}
-              className="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full border border-card-border bg-card-bg backdrop-blur-sm mb-7"
+              className="text-base text-text-secondary mb-5"
             >
-              <span className="relative flex h-2 w-2">
-                <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75" />
-                <span className="relative inline-flex rounded-full h-2 w-2 bg-emerald-500" />
-              </span>
-              <span className="font-mono text-xs tracking-wide text-text-secondary">
-                Available for Internship &amp; Freelance Projects
-              </span>
-            </motion.div>
+              Web developer in Bekasi — currently open to internships and freelance work.
+            </motion.p>
 
             <motion.h1
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.5, delay: 0.08 }}
-              className="font-display text-4xl sm:text-5xl md:text-[64px] font-semibold tracking-[-0.035em] leading-[1.06] mb-6 text-foreground"
+              className="font-display text-4xl sm:text-5xl md:text-[64px] font-bold tracking-[-0.03em] leading-[1.05] mb-6 text-foreground"
             >
-              Alif Fajdhan{" "}
-              <span className="text-palette-gradient block sm:inline">
-                Yudhistiro.
-              </span>
+              Alif Fajdhan Yudhistiro
             </motion.h1>
 
             <motion.p
@@ -88,7 +79,7 @@ export default function Hero() {
             >
               <div className="flex items-center gap-8">
                 <div>
-                  <div className="font-mono text-xs text-text-secondary uppercase tracking-wider">
+                  <div className="text-xs text-text-secondary">
                     Role
                   </div>
                   <div className="text-sm font-medium text-foreground mt-0.5">
@@ -96,7 +87,7 @@ export default function Hero() {
                   </div>
                 </div>
                 <div>
-                  <div className="font-mono text-xs text-text-secondary uppercase tracking-wider">
+                  <div className="text-xs text-text-secondary">
                     Shipped
                   </div>
                   <div className="text-sm font-medium text-foreground mt-0.5">
@@ -153,7 +144,7 @@ export default function Hero() {
                     className="w-full h-full object-cover grayscale-[18%] contrast-[1.03] hover:grayscale-0 transition-all duration-700"
                   />
                 </div>
-                <div className="pt-3 px-1 flex items-center justify-between font-mono text-[11px] text-text-secondary uppercase tracking-wider">
+                <div className="pt-3 px-1 flex items-center justify-between text-[11px] text-text-secondary">
                   <span>Alif F. Yudhistiro</span>
                   <span>Informatics Eng.</span>
                 </div>

@@ -1,22 +1,17 @@
 import type { Metadata } from "next";
-import { Inter, Plus_Jakarta_Sans, JetBrains_Mono } from "next/font/google";
+import { DM_Sans, Manrope } from "next/font/google";
 import "./globals.css";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import { ThemeProvider } from "@/components/ThemeProvider";
 
-const inter = Inter({
-  variable: "--font-inter",
+const dmSans = DM_Sans({
+  variable: "--font-body",
   subsets: ["latin"],
 });
 
-const jakarta = Plus_Jakarta_Sans({
-  variable: "--font-jakarta",
-  subsets: ["latin"],
-});
-
-const jetbrainsMono = JetBrains_Mono({
-  variable: "--font-mono",
+const manrope = Manrope({
+  variable: "--font-heading",
   subsets: ["latin"],
 });
 
@@ -43,7 +38,7 @@ export default function RootLayout({
   return (
     <html
       lang="id"
-      className={`${inter.variable} ${jakarta.variable} ${jetbrainsMono.variable} antialiased scroll-smooth overflow-x-hidden`}
+      className={`${dmSans.variable} ${manrope.variable} antialiased scroll-smooth overflow-x-hidden`}
       suppressHydrationWarning
     >
       <body

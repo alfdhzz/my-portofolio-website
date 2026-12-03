@@ -55,9 +55,8 @@
   --color-card-border: var(--card-border);
   --color-shadow-color: var(--shadow-color);
 
-  --font-sans: var(--font-inter);
-  --font-display: var(--font-jakarta);
-  --font-mono: var(--font-mono);
+  --font-sans: var(--font-body);
+  --font-display: var(--font-heading);
 }
 
 html {
@@ -76,7 +75,7 @@ body {
     linear-gradient(165deg, #ECECEC 0%, #E3E3E3 48%, #D2D2D2 100%);
   background-attachment: fixed;
   color: var(--foreground);
-  font-family: var(--font-sans), system-ui, sans-serif;
+  font-family: var(--font-body), system-ui, sans-serif;
   transition: background-color 0.4s ease, color 0.4s ease;
 }
 
@@ -91,7 +90,7 @@ body {
 }
 
 h1, h2, h3, h4 {
-  font-family: var(--font-display), var(--font-sans), sans-serif;
+  font-family: var(--font-heading), var(--font-body), sans-serif;
 }
 
 /* Palette Gradient Utilities */

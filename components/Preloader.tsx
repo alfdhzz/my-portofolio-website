@@ -32,7 +32,7 @@ export default function Preloader() {
           transition={{ duration: 0.65, ease: [0.76, 0, 0.24, 1] }}
           className="fixed inset-0 z-[100] bg-[#121212] flex flex-col justify-between p-8 sm:p-12 overflow-hidden"
         >
-          <div className="flex items-center justify-between font-mono text-xs uppercase tracking-widest text-[#696969]">
+          <div className="flex items-center justify-between text-xs text-[#696969]">
             <span>AFY — Portfolio</span>
             <span>Bekasi, ID</span>
           </div>
@@ -42,7 +42,7 @@ export default function Preloader() {
               initial={{ opacity: 0, y: 16 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.5 }}
-              className="font-mono text-xs uppercase tracking-[0.2em] text-[#A8A8A8] mb-3"
+              className="text-xs text-[#A8A8A8] mb-3"
             >
               Fullstack Web Developer
             </motion.p>

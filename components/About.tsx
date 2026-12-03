@@ -41,14 +41,8 @@ export default function About() {
             transition={{ duration: 0.5 }}
             className="lg:col-span-6"
           >
-            <div className="font-mono text-xs uppercase tracking-[0.2em] text-text-secondary mb-4">
-              01 / Profile
-            </div>
             <h2 className="font-display text-3xl sm:text-4xl font-semibold tracking-[-0.025em] leading-[1.15] text-foreground mb-7">
-              Turning practical ideas into{" "}
-              <span className="text-palette-gradient">
-                dependable web software.
-              </span>
+              A bit about me
             </h2>
 
             <div className="space-y-5 text-base text-text-secondary leading-relaxed">
@@ -83,7 +77,7 @@ export default function About() {
                   className="group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform"
                 />
               </a>
-              <span className="font-mono text-xs text-text-secondary">
+              <span className="text-xs text-text-secondary">
                 Open for internships &amp; client work
               </span>
             </div>
@@ -101,11 +95,8 @@ export default function About() {
               {disciplines.map((item) => (
                 <div
                   key={item.index}
-                  className="py-6 flex gap-5 items-start group"
+                  className="py-6 group"
                 >
-                  <span className="font-mono text-xs text-text-secondary pt-1.5">
-                    {item.index}
-                  </span>
                   <div>
                     <h3 className="font-display text-lg font-semibold text-foreground mb-1.5 group-hover:text-primary transition-colors">
                       {item.title}

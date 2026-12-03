@@ -140,17 +140,11 @@ export default function Skills() {
           className="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-14"
         >
           <div>
-            <div className="font-mono text-xs uppercase tracking-[0.2em] text-text-secondary mb-3">
-              02 / Stack &amp; Tooling
-            </div>
             <h2 className="font-display text-3xl sm:text-4xl font-semibold tracking-[-0.025em] text-foreground">
-              Technologies I{" "}
-              <span className="text-palette-gradient">build with.</span>
+              Tools I use
             </h2>
           </div>
-          <p className="font-mono text-xs text-text-secondary uppercase tracking-wider">
-            27 Tools Across 3 Layers
-          </p>
+
         </motion.div>
 
         <div className="divide-y divide-border-color border-y border-border-color">
@@ -164,15 +158,10 @@ export default function Skills() {
               className="py-9 grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-10 items-start"
             >
               <div className="lg:col-span-4">
-                <div className="flex items-baseline gap-3 mb-1.5">
-                  <span className="font-mono text-xs text-text-secondary">
-                    0{idx + 1}
-                  </span>
-                  <h3 className="font-display text-xl font-semibold text-foreground">
-                    {skillGroup.category}
-                  </h3>
-                </div>
-                <p className="text-sm text-text-secondary pl-7">
+                <h3 className="font-display text-xl font-semibold text-foreground mb-1.5">
+                  {skillGroup.category}
+                </h3>
+                <p className="text-sm text-text-secondary">
                   {skillGroup.note}
                 </p>
               </div>

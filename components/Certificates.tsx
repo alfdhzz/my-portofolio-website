@@ -39,16 +39,11 @@ export default function Certificates() {
             transition={{ duration: 0.45 }}
             className="lg:col-span-4"
           >
-            <div className="font-mono text-xs uppercase tracking-[0.2em] text-text-secondary mb-3">
-              04 / Credentials
-            </div>
             <h2 className="font-display text-3xl sm:text-4xl font-semibold tracking-[-0.025em] text-foreground mb-4">
-              Verified{" "}
-              <span className="text-palette-gradient">certifications.</span>
+              Certificates
             </h2>
             <p className="text-sm text-text-secondary leading-relaxed">
-              Formal training and technical certifications across software
-              development, computer operations, and AI-assisted workflows.
+              Courses and programs I&apos;ve completed so far.
             </p>
           </motion.div>
 
@@ -66,7 +61,7 @@ export default function Certificates() {
                 className="py-6 flex flex-col sm:flex-row sm:items-center justify-between gap-3 group hover:px-3 rounded-lg hover:bg-card-bg transition-all duration-200"
               >
                 <div className="flex items-baseline gap-5">
-                  <span className="font-mono text-xs text-text-secondary shrink-0">
+                  <span className="text-xs text-text-secondary shrink-0">
                     {cert.date}
                   </span>
                   <div>
@@ -79,7 +74,7 @@ export default function Certificates() {
                   </div>
                 </div>
 
-                <span className="inline-flex items-center gap-1 font-mono text-xs uppercase tracking-wider text-text-secondary group-hover:text-foreground pl-12 sm:pl-0 transition-colors shrink-0">
+                <span className="inline-flex items-center gap-1 text-xs text-text-secondary group-hover:text-foreground pl-12 sm:pl-0 transition-colors shrink-0">
                   <span>View PDF</span>
                   <ArrowUpRight
                     size={14}

@@ -43,7 +43,7 @@ export default function Navbar() {
             AFY<span className="text-text-secondary">.</span>
           </span>
           <span className="hidden sm:inline-block h-3.5 w-px bg-border-color" />
-          <span className="hidden sm:inline-block font-mono text-[11px] uppercase tracking-wider text-text-secondary">
+          <span className="hidden sm:inline-block text-[11px] text-text-secondary">
             Bekasi, ID
           </span>
         </Link>
@@ -104,9 +104,6 @@ export default function Navbar() {
                   className="flex items-center justify-between py-2.5 text-base font-medium text-text-secondary hover:text-foreground border-b border-border-color/60 last:border-none transition-colors"
                 >
                   <span>{link.name}</span>
-                  <span className="font-mono text-xs text-text-secondary/60">
-                    0{idx + 1}
-                  </span>
                 </Link>
               ))}
               <a

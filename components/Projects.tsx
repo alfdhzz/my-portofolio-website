@@ -108,12 +108,8 @@ export default function Projects() {
           className="flex flex-col sm:flex-row sm:items-end justify-between gap-6 mb-14"
         >
           <div>
-            <div className="font-mono text-xs uppercase tracking-[0.2em] text-text-secondary mb-3">
-              03 / Selected Work (0{projects.length})
-            </div>
             <h2 className="font-display text-3xl sm:text-4xl font-semibold tracking-[-0.025em] text-foreground">
-              Shipped web{" "}
-              <span className="text-palette-gradient">applications.</span>
+              Things I&apos;ve built
             </h2>
           </div>
 
@@ -121,7 +117,7 @@ export default function Projects() {
             href="https://github.com/alfdhzz"
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-center gap-1.5 font-mono text-xs uppercase tracking-wider text-text-secondary hover:text-foreground transition-colors group"
+            className="inline-flex items-center gap-1.5 text-xs text-text-secondary hover:text-foreground transition-colors group"
           >
             <span>GitHub Archive</span>
             <ArrowUpRight
@@ -156,13 +152,8 @@ export default function Projects() {
               </a>
 
               <div className="px-1 flex flex-col flex-grow">
-                <div className="flex items-center justify-between gap-2 font-mono text-[11px] uppercase tracking-wider text-text-secondary mb-2">
-                  <span>
-                    0{idx + 1} — {project.category}
-                  </span>
-                  <span className="px-2 py-0.5 rounded bg-primary/10 text-foreground">
-                    Featured
-                  </span>
+                <div className="text-sm text-text-secondary mb-1.5">
+                  {project.category}
                 </div>
 
                 <h3 className="font-display text-2xl font-semibold text-foreground mb-2.5">
@@ -178,7 +169,7 @@ export default function Projects() {
                     {project.tags.map((tag) => (
                       <span
                         key={tag}
-                        className="font-mono text-[11px] px-2.5 py-1 rounded border border-border-color text-text-secondary"
+                        className="text-[11px] px-2.5 py-1 rounded border border-border-color text-text-secondary"
                       >
                         {tag}
                       </span>
@@ -241,8 +232,8 @@ export default function Projects() {
                 </a>
 
                 <div className="flex flex-col flex-grow">
-                  <div className="font-mono text-[11px] uppercase tracking-wider text-text-secondary mb-1.5">
-                    0{indexNumber} — {project.category}
+                  <div className="text-[11px] text-text-secondary mb-1.5">
+                    {project.category}
                   </div>
 
                   <h3 className="font-display text-lg font-semibold text-foreground mb-2">
@@ -257,7 +248,7 @@ export default function Projects() {
                     {project.tags.map((tag) => (
                       <span
                         key={tag}
-                        className="font-mono text-[11px] px-2 py-0.5 rounded border border-border-color text-text-secondary"
+                        className="text-[11px] px-2 py-0.5 rounded border border-border-color text-text-secondary"
                       >
                         {tag}
                       </span>

@@ -56,14 +56,8 @@ export default function Contact() {
             className="lg:col-span-5 flex flex-col justify-between"
           >
             <div>
-              <div className="font-mono text-xs uppercase tracking-[0.2em] text-text-secondary mb-3">
-                05 / Contact
-              </div>
               <h2 className="font-display text-3xl sm:text-4xl font-semibold tracking-[-0.025em] leading-[1.15] text-foreground mb-5">
-                Start a project or{" "}
-                <span className="text-palette-gradient">
-                  collaborate together.
-                </span>
+                Get in touch
               </h2>
               <p className="text-sm sm:text-base text-text-secondary leading-relaxed mb-9">
                 Available for software engineering internships, custom website
@@ -73,7 +67,7 @@ export default function Contact() {
 
               <div className="divide-y divide-border-color border-y border-border-color mb-8">
                 <div className="py-4 flex items-center justify-between gap-4">
-                  <span className="font-mono text-xs uppercase tracking-wider text-text-secondary">
+                  <span className="text-xs text-text-secondary">
                     WhatsApp
                   </span>
                   <a
@@ -92,7 +86,7 @@ export default function Contact() {
                 </div>
 
                 <div className="py-4 flex items-center justify-between gap-4">
-                  <span className="font-mono text-xs uppercase tracking-wider text-text-secondary">
+                  <span className="text-xs text-text-secondary">
                     Email
                   </span>
                   <a
@@ -108,7 +102,7 @@ export default function Contact() {
                 </div>
 
                 <div className="py-4 flex items-center justify-between gap-4">
-                  <span className="font-mono text-xs uppercase tracking-wider text-text-secondary">
+                  <span className="text-xs text-text-secondary">
                     Base
                   </span>
                   <span className="text-sm font-medium text-foreground">
@@ -152,7 +146,7 @@ export default function Contact() {
             <input type="hidden" name="_captcha" value="false" />
             <input type="hidden" name="_template" value="table" />
 
-            <div className="font-mono text-xs uppercase tracking-wider text-text-secondary mb-6">
+            <div className="text-xs text-text-secondary mb-6">
               Direct Email Inquiry
             </div>
 
@@ -160,7 +154,7 @@ export default function Contact() {
               <div>
                 <label
                   htmlFor="name"
-                  className="block font-mono text-xs uppercase tracking-wider text-text-secondary mb-2"
+                  className="block text-xs text-text-secondary mb-2"
                 >
                   Name / Organization
                 </label>
@@ -176,7 +170,7 @@ export default function Contact() {
               <div>
                 <label
                   htmlFor="email"
-                  className="block font-mono text-xs uppercase tracking-wider text-text-secondary mb-2"
+                  className="block text-xs text-text-secondary mb-2"
                 >
                   Email Address
                 </label>
@@ -194,7 +188,7 @@ export default function Contact() {
             <div className="mb-5">
               <label
                 htmlFor="subject"
-                className="block font-mono text-xs uppercase tracking-wider text-text-secondary mb-2"
+                className="block text-xs text-text-secondary mb-2"
               >
                 Scope
               </label>
@@ -211,7 +205,7 @@ export default function Contact() {
             <div className="mb-6">
               <label
                 htmlFor="message"
-                className="block font-mono text-xs uppercase tracking-wider text-text-secondary mb-2"
+                className="block text-xs text-text-secondary mb-2"
               >
                 Project Brief
               </label>
