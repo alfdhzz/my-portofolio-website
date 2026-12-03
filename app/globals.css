@@ -11,16 +11,16 @@
   --background: #E3E3E3;
   --foreground: #121212;
   --text-secondary: #3E3E3E;
-  --border-color: rgba(62, 62, 62, 0.18);
+  --border-color: rgba(18, 18, 18, 0.12);
 
   --primary: #121212;
   --primary-dark: #000000;
   --primary-light: #3E3E3E;
   --accent: #696969;
 
-  --card-bg: rgba(255, 255, 255, 0.52);
-  --card-border: rgba(105, 105, 105, 0.25);
-  --shadow-color: rgba(18, 18, 18, 0.14);
+  --card-bg: rgba(255, 255, 255, 0.46);
+  --card-border: rgba(62, 62, 62, 0.16);
+  --shadow-color: rgba(18, 18, 18, 0.08);
 }
 
 .dark {
@@ -28,16 +28,16 @@
   --background: #121212;
   --foreground: #E3E3E3;
   --text-secondary: #A8A8A8;
-  --border-color: rgba(168, 168, 168, 0.16);
+  --border-color: rgba(227, 227, 227, 0.1);
 
   --primary: #E3E3E3;
   --primary-dark: #A8A8A8;
   --primary-light: #FFFFFF;
   --accent: #696969;
 
-  --card-bg: rgba(62, 62, 62, 0.34);
-  --card-border: rgba(168, 168, 168, 0.18);
-  --shadow-color: rgba(227, 227, 227, 0.16);
+  --card-bg: rgba(62, 62, 62, 0.24);
+  --card-border: rgba(168, 168, 168, 0.14);
+  --shadow-color: rgba(0, 0, 0, 0.35);
 }
 
 @theme inline {
@@ -56,6 +56,8 @@
   --color-shadow-color: var(--shadow-color);
 
   --font-sans: var(--font-inter);
+  --font-display: var(--font-jakarta);
+  --font-mono: var(--font-mono);
 }
 
 html {
@@ -68,54 +70,49 @@ body {
   max-width: 100vw;
   background-color: var(--background);
   background-image:
-    radial-gradient(ellipse 85% 55% at 50% -10%, rgba(255, 255, 255, 0.75) 0%, rgba(227, 227, 227, 0.35) 45%, transparent 75%),
-    radial-gradient(circle at 88% 22%, rgba(168, 168, 168, 0.45) 0%, transparent 55%),
-    radial-gradient(circle at 12% 78%, rgba(105, 105, 105, 0.22) 0%, transparent 55%),
-    linear-gradient(165deg, #ECECEC 0%, #E3E3E3 45%, #CFCFCF 100%);
+    radial-gradient(ellipse 85% 50% at 50% -10%, rgba(255, 255, 255, 0.8) 0%, rgba(227, 227, 227, 0.35) 45%, transparent 75%),
+    radial-gradient(circle at 88% 18%, rgba(168, 168, 168, 0.42) 0%, transparent 55%),
+    radial-gradient(circle at 10% 78%, rgba(105, 105, 105, 0.18) 0%, transparent 55%),
+    linear-gradient(165deg, #ECECEC 0%, #E3E3E3 48%, #D2D2D2 100%);
   background-attachment: fixed;
   color: var(--foreground);
-  font-family: var(--font-sans), Arial, Helvetica, sans-serif;
-  transition: background-color 0.5s ease, color 0.5s ease;
+  font-family: var(--font-sans), system-ui, sans-serif;
+  transition: background-color 0.4s ease, color 0.4s ease;
 }
 
 .dark body {
-  /* Atmospheric Monochrome Mist Gradient (#121212, #3E3E3E, #696969, #A8A8A8, #E3E3E3) */
   background-color: #121212;
   background-image:
-    radial-gradient(ellipse 85% 55% at 50% -12%, rgba(227, 227, 227, 0.16) 0%, rgba(168, 168, 168, 0.10) 35%, rgba(62, 62, 62, 0.08) 60%, transparent 80%),
-    radial-gradient(circle at 88% 18%, rgba(105, 105, 105, 0.28) 0%, rgba(62, 62, 62, 0.12) 40%, transparent 65%),
-    radial-gradient(circle at 12% 72%, rgba(62, 62, 62, 0.42) 0%, transparent 60%),
-    linear-gradient(165deg, #242424 0%, #171717 38%, #121212 72%, #0A0A0A 100%);
+    radial-gradient(ellipse 80% 45% at 50% -12%, rgba(227, 227, 227, 0.12) 0%, rgba(168, 168, 168, 0.07) 35%, transparent 75%),
+    radial-gradient(circle at 88% 16%, rgba(105, 105, 105, 0.22) 0%, rgba(62, 62, 62, 0.08) 45%, transparent 65%),
+    radial-gradient(circle at 12% 75%, rgba(62, 62, 62, 0.35) 0%, transparent 60%),
+    linear-gradient(165deg, #1D1D1D 0%, #141414 42%, #121212 75%, #0C0C0C 100%);
   background-attachment: fixed;
+}
+
+h1, h2, h3, h4 {
+  font-family: var(--font-display), var(--font-sans), sans-serif;
 }
 
 /* Palette Gradient Utilities */
 .text-palette-gradient {
-  background-image: linear-gradient(135deg, #121212 0%, #3E3E3E 50%, #696969 100%);
+  background-image: linear-gradient(135deg, #121212 0%, #3E3E3E 55%, #696969 100%);
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
 }
 
 .dark .text-palette-gradient {
-  background-image: linear-gradient(135deg, #E3E3E3 0%, #A8A8A8 55%, #696969 100%);
+  background-image: linear-gradient(135deg, #FFFFFF 0%, #E3E3E3 40%, #A8A8A8 85%, #696969 100%);
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
 }
 
 .bg-palette-gradient {
-  background-image: linear-gradient(135deg, #121212 0%, #3E3E3E 60%, #696969 100%);
+  background-image: linear-gradient(135deg, #121212 0%, #3E3E3E 100%);
 }
 
 .dark .bg-palette-gradient {
-  background-image: linear-gradient(135deg, #E3E3E3 0%, #A8A8A8 100%);
-}
-
-.bg-palette-bar {
-  background-image: linear-gradient(90deg, #121212 0%, #696969 50%, #A8A8A8 100%);
-}
-
-.dark .bg-palette-bar {
-  background-image: linear-gradient(90deg, #E3E3E3 0%, #A8A8A8 50%, #3E3E3E 100%);
+  background-image: linear-gradient(135deg, #E3E3E3 0%, #B8B8B8 100%);
 }

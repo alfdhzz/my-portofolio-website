@@ -10,15 +10,15 @@ export function ThemeToggle() {
 
   useEffect(() => setMounted(true), []);
 
-  if (!mounted) return <div className="w-10 h-10" />;
+  if (!mounted) return <div className="w-9 h-9" />;
 
   return (
     <button
       onClick={() => setTheme(theme === "dark" ? "light" : "dark")}
-      className="p-2.5 rounded-full bg-card-bg border border-card-border hover:bg-card-bg/80 hover:border-primary/50 text-foreground hover:text-primary transition-all duration-300 hover:scale-110 hover:rotate-12 shadow-sm cursor-pointer"
+      className="w-9 h-9 inline-flex items-center justify-center rounded-full bg-card-bg border border-card-border hover:border-primary/40 text-text-secondary hover:text-foreground transition-colors cursor-pointer"
       aria-label="Toggle Dark Mode"
     >
-      {theme === "dark" ? <Sun size={18} /> : <Moon size={18} />}
+      {theme === "dark" ? <Sun size={15} /> : <Moon size={15} />}
     </button>
   );
 }

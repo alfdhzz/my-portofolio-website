@@ -2,7 +2,7 @@
 
 import { useState, useEffect } from "react";
 import Link from "next/link";
-import { Menu, X } from "lucide-react";
+import { Menu, X, ArrowUpRight } from "lucide-react";
 import { motion, AnimatePresence } from "framer-motion";
 import { ThemeToggle } from "./ThemeToggle";
 
@@ -12,69 +12,75 @@ export default function Navbar() {
 
   useEffect(() => {
     const handleScroll = () => {
-      setScrolled(window.scrollY > 20);
+      setScrolled(window.scrollY > 24);
     };
     window.addEventListener("scroll", handleScroll);
     return () => window.removeEventListener("scroll", handleScroll);
   }, []);
 
   const navLinks = [
-    { name: "Home", href: "#home" },
-    { name: "About", href: "#about" },
-    { name: "Skills", href: "#skills" },
-    { name: "Projects", href: "#projects" },
-    { name: "Certificates", href: "#certificates" },
+    { name: "Profile", href: "#about" },
+    { name: "Stack", href: "#skills" },
+    { name: "Work", href: "#projects" },
+    { name: "Credentials", href: "#certificates" },
     { name: "Contact", href: "#contact" },
   ];
 
   return (
-    <header
-      className={`fixed top-0 w-full z-50 transition-all duration-300 ${
-        scrolled
-          ? "bg-background/70 backdrop-blur-xl border-b border-border-color shadow-sm py-3"
-          : "bg-transparent py-5"
-      }`}
-    >
-      <div className="container mx-auto px-6 md:px-12 flex items-center justify-between">
+    <header className="fixed top-0 left-0 right-0 z-50 px-4 sm:px-6 pt-4 transition-all duration-300">
+      <div
+        className={`max-w-6xl mx-auto flex items-center justify-between transition-all duration-300 rounded-full px-5 ${
+          scrolled
+            ? "py-2.5 bg-background/80 backdrop-blur-xl border border-card-border shadow-[0_8px_32px_var(--shadow-color)]"
+            : "py-3 bg-background/40 backdrop-blur-md border border-transparent"
+        }`}
+      >
         <Link
           href="#home"
-          className="text-2xl font-black tracking-tighter group flex items-center"
+          className="flex items-center gap-2.5 group"
         >
-          <span className="text-palette-gradient group-hover:opacity-80 transition-opacity">
-            AFY<span className="text-primary">.</span>
+          <span className="font-display text-lg font-bold tracking-tight text-foreground">
+            AFY<span className="text-text-secondary">.</span>
+          </span>
+          <span className="hidden sm:inline-block h-3.5 w-px bg-border-color" />
+          <span className="hidden sm:inline-block font-mono text-[11px] uppercase tracking-wider text-text-secondary">
+            Bekasi, ID
           </span>
         </Link>
 
         {/* Desktop Nav */}
-        <nav className="hidden md:flex items-center gap-8">
+        <nav className="hidden md:flex items-center gap-7">
           {navLinks.map((link) => (
             <Link
               key={link.name}
               href={link.href}
-              className="relative text-base font-medium text-text-secondary hover:text-primary transition-colors group"
+              className="text-sm font-medium text-text-secondary hover:text-foreground transition-colors"
             >
               {link.name}
-              <span className="absolute -bottom-1 left-0 w-full h-[2px] bg-primary scale-x-0 group-hover:scale-x-100 transition-transform origin-left duration-300"></span>
             </Link>
           ))}
+        </nav>
+
+        <div className="hidden md:flex items-center gap-3">
           <ThemeToggle />
           <a
             href="#contact"
-            className="px-6 py-2.5 text-base font-medium text-background bg-palette-gradient hover:opacity-90 rounded-full transition-all shadow-[0_0_20px_var(--shadow-color)]"
+            className="inline-flex items-center gap-1.5 px-4 py-2 text-sm font-medium text-background bg-palette-gradient hover:opacity-90 rounded-full transition-all"
           >
-            Hire Me
+            Let&apos;s Talk
+            <ArrowUpRight size={15} />
           </a>
-        </nav>
+        </div>
 
         {/* Mobile Toggle */}
-        <div className="md:hidden flex items-center gap-4">
+        <div className="md:hidden flex items-center gap-2.5">
           <ThemeToggle />
           <button
             className="text-foreground p-2 hover:text-primary transition-colors cursor-pointer"
             onClick={() => setIsOpen(!isOpen)}
             aria-label="Toggle Menu"
           >
-            {isOpen ? <X size={24} /> : <Menu size={24} />}
+            {isOpen ? <X size={20} /> : <Menu size={20} />}
           </button>
         </div>
       </div>
@@ -83,28 +89,33 @@ export default function Navbar() {
       <AnimatePresence>
         {isOpen && (
           <motion.nav
-            initial={{ opacity: 0, y: -20 }}
+            initial={{ opacity: 0, y: -12 }}
             animate={{ opacity: 1, y: 0 }}
-            exit={{ opacity: 0, y: -20 }}
-            className="absolute top-full left-0 w-full bg-background/90 backdrop-blur-xl border-b border-border-color shadow-lg md:hidden"
+            exit={{ opacity: 0, y: -12 }}
+            transition={{ duration: 0.2 }}
+            className="max-w-6xl mx-auto mt-2 rounded-2xl bg-background/95 backdrop-blur-xl border border-card-border shadow-xl md:hidden overflow-hidden"
           >
-            <div className="flex flex-col py-4 px-6 gap-4">
-              {navLinks.map((link) => (
+            <div className="flex flex-col py-4 px-5 gap-1">
+              {navLinks.map((link, idx) => (
                 <Link
                   key={link.name}
                   href={link.href}
                   onClick={() => setIsOpen(false)}
-                  className="text-lg font-medium text-text-secondary hover:text-primary transition-all duration-300 hover:translate-x-2"
+                  className="flex items-center justify-between py-2.5 text-base font-medium text-text-secondary hover:text-foreground border-b border-border-color/60 last:border-none transition-colors"
                 >
-                  {link.name}
+                  <span>{link.name}</span>
+                  <span className="font-mono text-xs text-text-secondary/60">
+                    0{idx + 1}
+                  </span>
                 </Link>
               ))}
               <a
                 href="#contact"
                 onClick={() => setIsOpen(false)}
-                className="inline-flex justify-center px-6 py-3 mt-2 text-base font-medium text-background bg-palette-gradient hover:opacity-90 rounded-full shadow-[0_0_20px_var(--shadow-color)]"
+                className="inline-flex items-center justify-center gap-1.5 px-5 py-3 mt-3 text-sm font-medium text-background bg-palette-gradient rounded-full"
               >
-                Hire Me
+                Let&apos;s Talk
+                <ArrowUpRight size={15} />
               </a>
             </div>
           </motion.nav>

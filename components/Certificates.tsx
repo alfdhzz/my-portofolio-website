@@ -1,10 +1,15 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { Award, ExternalLink } from "lucide-react";
+import { ArrowUpRight } from "lucide-react";
 
-// You can edit your certificate data here!
 const certificates = [
+  {
+    title: "AI Productivity & API Integration",
+    issuer: "Hacktiv8",
+    date: "2026",
+    link: "/serti-3.pdf",
+  },
   {
     title: "JavaScript Essentials 1",
     issuer: "Cisco Networking Academy",
@@ -13,67 +18,77 @@ const certificates = [
   },
   {
     title: "Operator Komputer Madya",
-    issuer: "Kominfo (Digital Talent Scholarship)",
+    issuer: "Kominfo — Digital Talent Scholarship",
     date: "2024",
     link: "/serti-2.pdf",
   },
-  {
-    title: "AI Productivity & API Integration",
-    issuer: "Hacktiv8",
-    date: "2026",
-    link: "/serti-3.pdf",
-  }
 ];
 
 export default function Certificates() {
   return (
-    <section id="certificates" className="py-20 relative overflow-hidden bg-black/5 dark:bg-white/5">
-      <div className="container mx-auto px-6 md:px-12">
-        <motion.div
-          initial={{ opacity: 0, y: 20 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true, margin: "-100px" }}
-          transition={{ duration: 0.5 }}
-          className="mb-12 text-center"
-        >
-          <h2 className="text-3xl md:text-4xl font-bold mb-4">
-            My <span className="text-palette-gradient">Certificates</span>
-          </h2>
-          <div className="w-20 h-1 bg-palette-bar mx-auto rounded-full"></div>
-        </motion.div>
+    <section
+      id="certificates"
+      className="py-24 relative overflow-hidden border-t border-border-color"
+    >
+      <div className="max-w-6xl mx-auto px-6">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-16 items-start">
+          <motion.div
+            initial={{ opacity: 0, y: 18 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true, margin: "-80px" }}
+            transition={{ duration: 0.45 }}
+            className="lg:col-span-4"
+          >
+            <div className="font-mono text-xs uppercase tracking-[0.2em] text-text-secondary mb-3">
+              04 / Credentials
+            </div>
+            <h2 className="font-display text-3xl sm:text-4xl font-semibold tracking-[-0.025em] text-foreground mb-4">
+              Verified{" "}
+              <span className="text-palette-gradient">certifications.</span>
+            </h2>
+            <p className="text-sm text-text-secondary leading-relaxed">
+              Formal training and technical certifications across software
+              development, computer operations, and AI-assisted workflows.
+            </p>
+          </motion.div>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 max-w-5xl mx-auto">
-          {certificates.map((cert, idx) => (
-            <motion.div
-              key={idx}
-              initial={{ opacity: 0, y: 20 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true, margin: "-100px" }}
-              transition={{ duration: 0.5, delay: idx * 0.1 }}
-              className="bg-card-bg backdrop-blur-md border border-card-border p-6 rounded-2xl flex flex-col items-center text-center hover:border-primary/50 hover:-translate-y-1 transition-all group shadow-sm hover:shadow-[0_8px_30px_var(--shadow-color)]"
-            >
-              <div className="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center text-primary mb-6 group-hover:scale-110 transition-transform">
-                <Award size={32} />
-              </div>
-              <h3 className="text-xl font-bold text-foreground mb-2 group-hover:text-primary transition-colors">
-                {cert.title}
-              </h3>
-              <p className="text-text-secondary font-light mb-4 flex-grow">
-                {cert.issuer}
-              </p>
-              <div className="flex items-center justify-between w-full pt-4 border-t border-border-color">
-                <span className="text-sm font-medium text-text-secondary">{cert.date}</span>
-                <a 
-                  href={cert.link}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="text-primary hover:text-primary-light flex items-center gap-1 text-sm font-medium transition-colors"
-                >
-                  View <ExternalLink size={14} />
-                </a>
-              </div>
-            </motion.div>
-          ))}
+          <div className="lg:col-span-8 divide-y divide-border-color border-y border-border-color">
+            {certificates.map((cert, idx) => (
+              <motion.a
+                key={cert.title}
+                href={cert.link}
+                target="_blank"
+                rel="noopener noreferrer"
+                initial={{ opacity: 0, y: 16 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true, margin: "-80px" }}
+                transition={{ duration: 0.4, delay: idx * 0.08 }}
+                className="py-6 flex flex-col sm:flex-row sm:items-center justify-between gap-3 group hover:px-3 rounded-lg hover:bg-card-bg transition-all duration-200"
+              >
+                <div className="flex items-baseline gap-5">
+                  <span className="font-mono text-xs text-text-secondary shrink-0">
+                    {cert.date}
+                  </span>
+                  <div>
+                    <h3 className="font-display text-lg font-semibold text-foreground group-hover:text-primary transition-colors">
+                      {cert.title}
+                    </h3>
+                    <p className="text-sm text-text-secondary mt-0.5">
+                      {cert.issuer}
+                    </p>
+                  </div>
+                </div>
+
+                <span className="inline-flex items-center gap-1 font-mono text-xs uppercase tracking-wider text-text-secondary group-hover:text-foreground pl-12 sm:pl-0 transition-colors shrink-0">
+                  <span>View PDF</span>
+                  <ArrowUpRight
+                    size={14}
+                    className="group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform"
+                  />
+                </span>
+              </motion.a>
+            ))}
+          </div>
         </div>
       </div>
     </section>

@@ -77,9 +77,10 @@ type SkillItem = {
   color: string;
 };
 
-const skills: { category: string; items: SkillItem[] }[] = [
+const skills: { category: string; note: string; items: SkillItem[] }[] = [
   {
     category: "Frontend",
+    note: "Component architecture, styling systems & responsive UI",
     items: [
       { name: "HTML5", icon: FaHtml5, color: "text-[#E34F26]" },
       { name: "CSS3", icon: FaCss3Alt, color: "text-[#1572B6]" },
@@ -92,7 +93,8 @@ const skills: { category: string; items: SkillItem[] }[] = [
     ],
   },
   {
-    category: "Backend & Database",
+    category: "Backend & Data",
+    note: "Server runtimes, APIs, relational & cloud databases",
     items: [
       { name: "Node.js", icon: FaNodeJs, color: "text-[#339933] dark:text-[#5FA04E]" },
       { name: "Express.js", icon: SiExpress, color: "text-[#000000] dark:text-[#FFFFFF]" },
@@ -106,7 +108,8 @@ const skills: { category: string; items: SkillItem[] }[] = [
     ],
   },
   {
-    category: "Tools & Others",
+    category: "Tools & Workflow",
+    note: "Version control, deployment, API testing & design suites",
     items: [
       { name: "Git", icon: FaGitAlt, color: "text-[#F05032]" },
       { name: "GitHub", icon: FaGithub, color: "text-[#181717] dark:text-[#FFFFFF]" },
@@ -124,44 +127,66 @@ const skills: { category: string; items: SkillItem[] }[] = [
 
 export default function Skills() {
   return (
-    <section id="skills" className="py-20 relative overflow-hidden">
-      <div className="container mx-auto px-6 md:px-12">
+    <section
+      id="skills"
+      className="py-24 relative overflow-hidden border-t border-border-color"
+    >
+      <div className="max-w-6xl mx-auto px-6">
         <motion.div
-          initial={{ opacity: 0, y: 20 }}
+          initial={{ opacity: 0, y: 18 }}
           whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true, margin: "-100px" }}
-          transition={{ duration: 0.5 }}
-          className="mb-12 text-center"
+          viewport={{ once: true, margin: "-80px" }}
+          transition={{ duration: 0.45 }}
+          className="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-14"
         >
-          <h2 className="text-3xl md:text-4xl font-bold mb-4">
-            My <span className="text-palette-gradient">Skills</span>
-          </h2>
-          <div className="w-20 h-1 bg-palette-bar mx-auto rounded-full"></div>
+          <div>
+            <div className="font-mono text-xs uppercase tracking-[0.2em] text-text-secondary mb-3">
+              02 / Stack &amp; Tooling
+            </div>
+            <h2 className="font-display text-3xl sm:text-4xl font-semibold tracking-[-0.025em] text-foreground">
+              Technologies I{" "}
+              <span className="text-palette-gradient">build with.</span>
+            </h2>
+          </div>
+          <p className="font-mono text-xs text-text-secondary uppercase tracking-wider">
+            27 Tools Across 3 Layers
+          </p>
         </motion.div>
 
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+        <div className="divide-y divide-border-color border-y border-border-color">
           {skills.map((skillGroup, idx) => (
             <motion.div
-              key={idx}
-              initial={{ opacity: 0, y: 30 }}
+              key={skillGroup.category}
+              initial={{ opacity: 0, y: 18 }}
               whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true, margin: "-100px" }}
-              transition={{ duration: 0.5, delay: idx * 0.1 }}
-              className="bg-card-bg backdrop-blur-md border border-card-border p-6 sm:p-8 rounded-2xl hover:shadow-[0_0_24px_var(--shadow-color)] hover:border-primary/50 transition-all"
+              viewport={{ once: true, margin: "-80px" }}
+              transition={{ duration: 0.45, delay: idx * 0.08 }}
+              className="py-9 grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-10 items-start"
             >
-              <h3 className="text-2xl font-semibold mb-6 text-foreground text-center">
-                {skillGroup.category}
-              </h3>
-              <div className="flex flex-wrap justify-center gap-3">
-                {skillGroup.items.map((item, itemIdx) => {
+              <div className="lg:col-span-4">
+                <div className="flex items-baseline gap-3 mb-1.5">
+                  <span className="font-mono text-xs text-text-secondary">
+                    0{idx + 1}
+                  </span>
+                  <h3 className="font-display text-xl font-semibold text-foreground">
+                    {skillGroup.category}
+                  </h3>
+                </div>
+                <p className="text-sm text-text-secondary pl-7">
+                  {skillGroup.note}
+                </p>
+              </div>
+
+              <div className="lg:col-span-8 flex flex-wrap gap-2.5">
+                {skillGroup.items.map((item) => {
                   const Icon = item.icon;
                   return (
                     <span
-                      key={itemIdx}
-                      className="flex items-center gap-2.5 px-4 py-2 bg-primary/10 text-foreground text-sm font-medium rounded-lg border border-card-border hover:bg-primary/15 hover:border-primary/40 hover:scale-105 hover:shadow-[0_4px_12px_var(--shadow-color)] transition-all duration-300 cursor-default"
+                      key={item.name}
+                      className="inline-flex items-center gap-2.5 px-3.5 py-2 bg-card-bg backdrop-blur-sm text-foreground text-sm font-medium rounded-lg border border-card-border hover:border-primary/40 hover:-translate-y-0.5 transition-all duration-200 cursor-default"
                     >
-                      <Icon className={`text-lg shrink-0 ${item.color}`} />
-                      {item.name}
+                      <Icon className={`text-[17px] shrink-0 ${item.color}`} />
+                      <span>{item.name}</span>
                     </span>
                   );
                 })}

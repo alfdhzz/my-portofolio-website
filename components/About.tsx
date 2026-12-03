@@ -1,99 +1,122 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { Code, Server, Cpu, Rocket } from "lucide-react";
+import { ArrowUpRight } from "lucide-react";
 import { FaWhatsapp } from "react-icons/fa";
+
+const disciplines = [
+  {
+    index: "01",
+    title: "Frontend Engineering",
+    detail:
+      "Responsive web interfaces with clean typography, tactile interactions, and strong performance across mobile and desktop viewports.",
+  },
+  {
+    index: "02",
+    title: "Backend & Data Architecture",
+    detail:
+      "Structured relational schemas, REST APIs, POS logic, and real-time integrations using Next.js, Node.js, PHP, Python, and SQL.",
+  },
+  {
+    index: "03",
+    title: "AI-Augmented Delivery",
+    detail:
+      "Combining strong engineering fundamentals with modern AI tooling and computer vision workflows to ship reliable software faster.",
+  },
+];
 
 export default function About() {
   return (
-    <section id="about" className="py-20 relative overflow-hidden">
-      <div className="container mx-auto px-6 md:px-12">
-        <motion.div
-          initial={{ opacity: 0, y: 20 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true, margin: "-100px" }}
-          transition={{ duration: 0.5 }}
-          className="mb-12 text-center"
-        >
-          <h2 className="text-3xl md:text-4xl font-bold mb-4">
-            About <span className="text-palette-gradient">Me</span>
-          </h2>
-          <div className="w-20 h-1 bg-palette-bar mx-auto rounded-full"></div>
-        </motion.div>
-
-        <div className="flex flex-col lg:flex-row gap-12 items-center">
+    <section
+      id="about"
+      className="py-24 relative overflow-hidden border-t border-border-color"
+    >
+      <div className="max-w-6xl mx-auto px-6">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16">
+          {/* Left Narrative */}
           <motion.div
-            initial={{ opacity: 0, x: -30 }}
-            whileInView={{ opacity: 1, x: 0 }}
-            viewport={{ once: true, margin: "-100px" }}
-            transition={{ duration: 0.5, delay: 0.2 }}
-            className="flex-1 space-y-6 text-lg text-text-secondary leading-relaxed font-light"
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true, margin: "-80px" }}
+            transition={{ duration: 0.5 }}
+            className="lg:col-span-6"
           >
-            <p>
-              I am an Informatics Engineering student at Universitas Bani Saleh Bekasi with a strong ambition to become a <span className="text-primary font-medium">fullstack web developer</span>. I focus on building modern, scalable, and user-centered web applications that deliver real value.
-            </p>
-            <p>
-              I am currently developing my skills across both frontend and backend technologies, including HTML, CSS, JavaScript, Tailwind CSS, Bootstrap, React, Next.js, Node.js, and PHP. I enjoy transforming ideas into functional applications, from designing intuitive user interfaces to building efficient backend systems.
-            </p>
-            <p>
-              In my learning process, I leverage <span className="text-primary font-medium">AI-assisted development</span> tools to enhance productivity, improve code quality, and accelerate problem-solving. I am continuously strengthening my fundamentals through hands-on projects and practical implementation.
-            </p>
-            <p>
-              I am highly driven to grow, collaborate, and contribute to impactful projects as a future fullstack web developer.
-            </p>
-            
-            <div className="flex flex-wrap items-center gap-3 mt-4">
-              <div className="inline-flex items-center gap-2 px-4 py-2 bg-card-bg backdrop-blur-sm text-primary font-medium rounded-lg border border-card-border shadow-sm text-base">
-                <Rocket size={18} />
-                Open to internships & collaborations
-              </div>
+            <div className="font-mono text-xs uppercase tracking-[0.2em] text-text-secondary mb-4">
+              01 / Profile
+            </div>
+            <h2 className="font-display text-3xl sm:text-4xl font-semibold tracking-[-0.025em] leading-[1.15] text-foreground mb-7">
+              Turning practical ideas into{" "}
+              <span className="text-palette-gradient">
+                dependable web software.
+              </span>
+            </h2>
+
+            <div className="space-y-5 text-base text-text-secondary leading-relaxed">
+              <p>
+                I am an Informatics Engineering student at{" "}
+                <span className="text-foreground font-medium">
+                  Universitas Bani Saleh Bekasi
+                </span>{" "}
+                focused on fullstack web development—bridging clean visual
+                execution on the frontend with structured, maintainable logic on
+                the backend.
+              </p>
+              <p>
+                From point-of-sale systems and school learning trackers to
+                corporate profiles and computer-vision web apps, I enjoy
+                shipping real products end-to-end using JavaScript, TypeScript,
+                React, Next.js, PHP, Python, and SQL databases.
+              </p>
+            </div>
+
+            <div className="mt-8 pt-6 border-t border-border-color flex flex-wrap items-center gap-4">
               <a
                 href="https://wa.me/6287804054071?text=Halo%20Alif%2C%20saya%20tertarik%20untuk%20mengajak%20kerja%20sama%20%2F%20kolaborasi%20project."
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 px-4 py-2 bg-palette-gradient text-background font-medium rounded-lg hover:opacity-90 transition-all shadow-[0_0_16px_var(--shadow-color)] text-base"
+                className="inline-flex items-center gap-2 px-4 py-2.5 bg-palette-gradient text-background text-sm font-medium rounded-lg hover:opacity-90 transition-all group"
               >
-                <FaWhatsapp size={18} />
-                WhatsApp: 0878-0405-4071
+                <FaWhatsapp size={17} className="text-emerald-600 dark:text-emerald-700" />
+                <span>Collaborate: 0878-0405-4071</span>
+                <ArrowUpRight
+                  size={15}
+                  className="group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform"
+                />
               </a>
+              <span className="font-mono text-xs text-text-secondary">
+                Open for internships &amp; client work
+              </span>
             </div>
           </motion.div>
 
+          {/* Right Architectural Spec Rows */}
           <motion.div
-            initial={{ opacity: 0, x: 30 }}
-            whileInView={{ opacity: 1, x: 0 }}
-            viewport={{ once: true, margin: "-100px" }}
-            transition={{ duration: 0.5, delay: 0.4 }}
-            className="flex-1 grid grid-cols-1 sm:grid-cols-2 gap-6 w-full"
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true, margin: "-80px" }}
+            transition={{ duration: 0.5, delay: 0.12 }}
+            className="lg:col-span-6 flex flex-col justify-center"
           >
-            {[
-              {
-                icon: <Code className="text-primary mb-4 group-hover:scale-110 transition-transform duration-300" size={32} />,
-                title: "Frontend",
-                desc: "Building responsive, accessible, and dynamic user interfaces.",
-              },
-              {
-                icon: <Server className="text-primary mb-4 group-hover:scale-110 transition-transform duration-300" size={32} />,
-                title: "Backend",
-                desc: "Developing robust APIs and efficient server-side logic.",
-              },
-              {
-                icon: <Cpu className="text-primary mb-4 group-hover:scale-110 transition-transform duration-300" size={32} />,
-                title: "AI-Assisted",
-                desc: "Leveraging modern AI tools to accelerate development.",
-              },
-            ].map((item, idx) => (
-              <div
-                key={idx}
-                className={`p-6 bg-card-bg backdrop-blur-md border border-card-border rounded-2xl hover:border-primary/50 hover:shadow-[0_0_20px_var(--shadow-color)] transition-all group ${
-                  idx === 2 ? "sm:col-span-2 lg:col-span-1" : ""
-                }`}
-              >
-                {item.icon}
-                <h3 className="text-xl font-bold text-foreground mb-2">{item.title}</h3>
-                <p className="text-sm text-text-secondary">{item.desc}</p>
-              </div>
-            ))}
+            <div className="divide-y divide-border-color border-y border-border-color">
+              {disciplines.map((item) => (
+                <div
+                  key={item.index}
+                  className="py-6 flex gap-5 items-start group"
+                >
+                  <span className="font-mono text-xs text-text-secondary pt-1.5">
+                    {item.index}
+                  </span>
+                  <div>
+                    <h3 className="font-display text-lg font-semibold text-foreground mb-1.5 group-hover:text-primary transition-colors">
+                      {item.title}
+                    </h3>
+                    <p className="text-sm text-text-secondary leading-relaxed">
+                      {item.detail}
+                    </p>
+                  </div>
+                </div>
+              ))}
+            </div>
           </motion.div>
         </div>
       </div>

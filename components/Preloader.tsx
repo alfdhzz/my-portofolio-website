@@ -7,15 +7,13 @@ export default function Preloader() {
   const [isLoading, setIsLoading] = useState(true);
 
   useEffect(() => {
-    // Mengatur lama animasi preloader (2 detik)
     const timer = setTimeout(() => {
       setIsLoading(false);
-    }, 2000);
+    }, 1100);
 
     return () => clearTimeout(timer);
   }, []);
 
-  // Mencegah scrolling saat preloader aktif
   useEffect(() => {
     if (isLoading) {
       document.body.style.overflow = "hidden";
@@ -31,53 +29,41 @@ export default function Preloader() {
           key="preloader"
           initial={{ opacity: 1 }}
           exit={{ opacity: 0, y: "-100%" }}
-          transition={{ duration: 0.8, ease: [0.76, 0, 0.24, 1] }}
-          className="fixed inset-0 z-[100] bg-[#121212] flex flex-col items-center justify-center overflow-hidden"
+          transition={{ duration: 0.65, ease: [0.76, 0, 0.24, 1] }}
+          className="fixed inset-0 z-[100] bg-[#121212] flex flex-col justify-between p-8 sm:p-12 overflow-hidden"
         >
-          {/* Subtle atmospheric mist glow */}
-          <div className="absolute top-0 left-1/2 -translate-x-1/2 w-[500px] h-[300px] bg-gradient-to-b from-[#696969]/30 via-[#3E3E3E]/15 to-transparent rounded-full blur-3xl pointer-events-none" />
-
-          {/* Animasi Teks Utama */}
-          <div className="flex items-center justify-center z-10 px-4">
-            <motion.div
-              initial={{ y: 50, opacity: 0 }}
-              animate={{ y: 0, opacity: 1 }}
-              transition={{ duration: 0.8, ease: "easeOut", delay: 0.2 }}
-              className="text-3xl md:text-5xl lg:text-6xl font-bold tracking-tight text-center max-w-[90vw] leading-tight"
-            >
-              <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#E3E3E3] via-[#A8A8A8] to-[#696969]">
-                Welcome to my portfolio website
-              </span>
-              <span className="text-[#E3E3E3]">.</span>
-            </motion.div>
+          <div className="flex items-center justify-between font-mono text-xs uppercase tracking-widest text-[#696969]">
+            <span>AFY — Portfolio</span>
+            <span>Bekasi, ID</span>
           </div>
-          
-          {/* Animasi Nama Anda */}
-          <div className="mt-4 z-10">
-            <motion.div
-              initial={{ y: 30, opacity: 0 }}
-              animate={{ y: 0, opacity: 1 }}
-              transition={{ duration: 0.8, ease: "easeOut", delay: 0.4 }}
-              className="text-lg md:text-xl text-[#A8A8A8] font-light tracking-widest uppercase text-center"
+
+          <div className="my-auto">
+            <motion.p
+              initial={{ opacity: 0, y: 16 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ duration: 0.5 }}
+              className="font-mono text-xs uppercase tracking-[0.2em] text-[#A8A8A8] mb-3"
+            >
+              Fullstack Web Developer
+            </motion.p>
+            <motion.h2
+              initial={{ opacity: 0, y: 24 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ duration: 0.55, delay: 0.08 }}
+              className="font-display text-3xl sm:text-5xl md:text-6xl font-semibold tracking-tight text-[#E3E3E3]"
             >
               Alif Fajdhan Yudhistiro
-            </motion.div>
+            </motion.h2>
           </div>
 
-          {/* Animasi Loading Bar */}
-          <motion.div 
-            className="mt-12 w-64 h-1 bg-[#3E3E3E] rounded-full overflow-hidden z-10"
-            initial={{ opacity: 0 }}
-            animate={{ opacity: 1 }}
-            transition={{ delay: 0.6 }}
-          >
-            <motion.div 
-              className="h-full bg-gradient-to-r from-[#696969] via-[#A8A8A8] to-[#E3E3E3]"
+          <div className="w-full h-px bg-[#3E3E3E] overflow-hidden">
+            <motion.div
+              className="h-full bg-[#E3E3E3]"
               initial={{ width: "0%" }}
               animate={{ width: "100%" }}
-              transition={{ duration: 1.2, ease: "easeInOut", delay: 0.5 }}
+              transition={{ duration: 0.95, ease: "easeInOut" }}
             />
-          </motion.div>
+          </div>
         </motion.div>
       )}
     </AnimatePresence>
