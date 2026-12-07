@@ -141,7 +141,7 @@ export default function Hero() {
                   <img
                     src="/profile-alif.jpeg"
                     alt="Alif Fajdhan Yudhistiro"
-                    className="w-full h-full object-cover grayscale-[18%] contrast-[1.03] hover:grayscale-0 transition-all duration-700"
+                    className="w-full h-full object-cover object-[50%_72%] grayscale-[10%] contrast-[1.02] hover:grayscale-0 transition-[filter] duration-700"
                   />
                 </div>
                 <div className="pt-3 px-1 flex items-center justify-between text-[11px] text-text-secondary">
