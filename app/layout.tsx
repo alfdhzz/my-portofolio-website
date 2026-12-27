@@ -16,13 +16,13 @@ const manrope = Manrope({
 });
 
 export const metadata: Metadata = {
-  title: "Alif Fajdhan Yudhistiro — Fullstack Web Developer",
+  title: "Alif Fajdhan Yudhistiro — Software Engineer & Streamer",
   description:
-    "Portfolio of Alif Fajdhan Yudhistiro, Informatics Engineering Student and Fullstack Web Developer crafting modern web applications.",
+    "Portfolio of Alif Fajdhan Yudhistiro — Software Engineer, AI-Assisted Development practitioner, and Streamer based in Bekasi, Indonesia.",
   openGraph: {
-    title: "Alif Fajdhan Yudhistiro — Fullstack Web Developer",
+    title: "Alif Fajdhan Yudhistiro — Software Engineer & Streamer",
     description:
-      "Informatics Engineering Student & Fullstack Web Developer based in Bekasi, Indonesia.",
+      "Software Engineer, AI-Assisted Development, and Streamer based in Bekasi, Indonesia.",
     url: "https://alif-portfolio.vercel.app",
     siteName: "AFY Portfolio",
     locale: "id_ID",

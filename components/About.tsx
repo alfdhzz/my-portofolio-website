@@ -7,21 +7,21 @@ import { FaWhatsapp } from "react-icons/fa";
 const disciplines = [
   {
     index: "01",
-    title: "Frontend Engineering",
+    title: "Software Engineering",
     detail:
-      "Responsive web interfaces with clean typography, tactile interactions, and strong performance across mobile and desktop viewports.",
+      "Building reliable web applications end-to-end—from responsive interfaces to structured APIs, POS systems, and SQL databases.",
   },
   {
     index: "02",
-    title: "Backend & Data Architecture",
+    title: "AI-Assisted Development",
     detail:
-      "Structured relational schemas, REST APIs, POS logic, and real-time integrations using Next.js, Node.js, PHP, Python, and SQL.",
+      "Leveraging modern AI tools, coding workflows, and computer vision to accelerate development while keeping code clean and maintainable.",
   },
   {
     index: "03",
-    title: "AI-Augmented Delivery",
+    title: "Streaming & Community",
     detail:
-      "Combining strong engineering fundamentals with modern AI tooling and computer vision workflows to ship reliable software faster.",
+      "Going live as a streamer to share tech, projects, and interactive sessions—connecting directly with viewers and fellow builders.",
   },
 ];
 
@@ -47,19 +47,26 @@ export default function About() {
 
             <div className="space-y-5 text-base text-text-secondary leading-relaxed">
               <p>
-                I am an Informatics Engineering student at{" "}
+                I am a{" "}
+                <span className="text-foreground font-medium">
+                  Software Engineer
+                </span>{" "}
+                and Informatics Engineering student at{" "}
                 <span className="text-foreground font-medium">
                   Universitas Bani Saleh Bekasi
                 </span>{" "}
-                focused on fullstack web development—bridging clean visual
-                execution on the frontend with structured, maintainable logic on
-                the backend.
+                focused on{" "}
+                <span className="text-foreground font-medium">
+                  AI-Assisted Development
+                </span>{" "}
+                and building real-world web applications end-to-end.
               </p>
               <p>
                 From point-of-sale systems and school learning trackers to
-                corporate profiles and computer-vision web apps, I enjoy
-                shipping real products end-to-end using JavaScript, TypeScript,
-                React, Next.js, PHP, Python, and SQL databases.
+                corporate profiles and computer-vision apps, I ship products
+                using JavaScript, TypeScript, React, Next.js, PHP, Python, and
+                SQL. Outside of engineering, I am also active as a{" "}
+                <span className="text-foreground font-medium">streamer</span>.
               </p>
             </div>
 

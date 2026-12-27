@@ -44,7 +44,7 @@ export default function Preloader() {
               transition={{ duration: 0.5 }}
               className="text-xs text-[#A8A8A8] mb-3"
             >
-              Fullstack Web Developer
+              Software Engineer · AI-Assisted Development · Streamer
             </motion.p>
             <motion.h2
               initial={{ opacity: 0, y: 24 }}

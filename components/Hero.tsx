@@ -20,7 +20,7 @@ export default function Hero() {
               transition={{ duration: 0.45 }}
               className="text-base text-text-secondary mb-5"
             >
-              Web developer in Bekasi — currently open to internships and freelance work.
+              Software Engineer · AI-Assisted Development · Streamer
             </motion.p>
 
             <motion.h1
@@ -39,8 +39,9 @@ export default function Hero() {
               className="text-base sm:text-lg text-text-secondary max-w-xl leading-relaxed mb-9 font-normal"
             >
               Informatics Engineering undergraduate at Universitas Bani Saleh
-              building clean, fast, and practical web applications across modern
-              frontend interfaces and backend systems.
+              building practical web software with AI-assisted workflows—and
+              going live as a streamer. Open to internships, freelance projects,
+              and collaborations.
             </motion.p>
 
             <motion.div
@@ -77,13 +78,21 @@ export default function Hero() {
               transition={{ duration: 0.5, delay: 0.32 }}
               className="pt-7 border-t border-border-color flex flex-wrap items-center justify-between gap-6"
             >
-              <div className="flex items-center gap-8">
+              <div className="flex flex-wrap items-center gap-x-8 gap-y-4">
                 <div>
                   <div className="text-xs text-text-secondary">
                     Role
                   </div>
                   <div className="text-sm font-medium text-foreground mt-0.5">
-                    Fullstack Developer
+                    Software Engineer &amp; Streamer
+                  </div>
+                </div>
+                <div>
+                  <div className="text-xs text-text-secondary">
+                    Focus
+                  </div>
+                  <div className="text-sm font-medium text-foreground mt-0.5">
+                    AI-Assisted Development
                   </div>
                 </div>
                 <div>
@@ -146,7 +155,7 @@ export default function Hero() {
                 </div>
                 <div className="pt-3 px-1 flex items-center justify-between text-[11px] text-text-secondary">
                   <span>Alif F. Yudhistiro</span>
-                  <span>Informatics Eng.</span>
+                  <span>Software Engineer</span>
                 </div>
               </div>
             </div>
