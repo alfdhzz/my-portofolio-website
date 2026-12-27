@@ -8,19 +8,19 @@
   --wet-concrete: #A8A8A8;
   --misty-white: #E3E3E3;
 
-  --background: #E3E3E3;
+  --background: #FFFFFF;
   --foreground: #121212;
-  --text-secondary: #3E3E3E;
-  --border-color: rgba(18, 18, 18, 0.12);
+  --text-secondary: #525252;
+  --border-color: rgba(18, 18, 18, 0.1);
 
   --primary: #121212;
   --primary-dark: #000000;
   --primary-light: #3E3E3E;
   --accent: #696969;
 
-  --card-bg: rgba(255, 255, 255, 0.46);
-  --card-border: rgba(62, 62, 62, 0.16);
-  --shadow-color: rgba(18, 18, 18, 0.08);
+  --card-bg: rgba(255, 255, 255, 0.85);
+  --card-border: rgba(18, 18, 18, 0.1);
+  --shadow-color: rgba(18, 18, 18, 0.06);
 }
 
 .dark {
@@ -69,10 +69,10 @@ body {
   max-width: 100vw;
   background-color: var(--background);
   background-image:
-    radial-gradient(ellipse 85% 50% at 50% -10%, rgba(255, 255, 255, 0.8) 0%, rgba(227, 227, 227, 0.35) 45%, transparent 75%),
-    radial-gradient(circle at 88% 18%, rgba(168, 168, 168, 0.42) 0%, transparent 55%),
-    radial-gradient(circle at 10% 78%, rgba(105, 105, 105, 0.18) 0%, transparent 55%),
-    linear-gradient(165deg, #ECECEC 0%, #E3E3E3 48%, #D2D2D2 100%);
+    radial-gradient(ellipse 85% 50% at 50% -10%, rgba(255, 255, 255, 1) 0%, rgba(248, 248, 248, 0.6) 50%, transparent 80%),
+    radial-gradient(circle at 88% 18%, rgba(227, 227, 227, 0.45) 0%, transparent 55%),
+    radial-gradient(circle at 10% 78%, rgba(227, 227, 227, 0.35) 0%, transparent 55%),
+    linear-gradient(165deg, #FFFFFF 0%, #FAFAFA 52%, #F2F2F2 100%);
   background-attachment: fixed;
   color: var(--foreground);
   font-family: var(--font-body), system-ui, sans-serif;

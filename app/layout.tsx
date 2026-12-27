@@ -45,7 +45,7 @@ export default function RootLayout({
         suppressHydrationWarning
         className="min-h-screen bg-background text-foreground flex flex-col font-sans transition-colors duration-300 overflow-x-hidden selection:bg-primary selection:text-background"
       >
-        <ThemeProvider attribute="class" defaultTheme="dark" enableSystem={false}>
+        <ThemeProvider attribute="class" defaultTheme="light" enableSystem={false} storageKey="afy-theme-v2">
           <Navbar />
           <main className="flex-grow overflow-x-hidden">{children}</main>
           <Footer />

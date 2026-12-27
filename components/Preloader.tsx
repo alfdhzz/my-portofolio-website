@@ -30,9 +30,9 @@ export default function Preloader() {
           initial={{ opacity: 1 }}
           exit={{ opacity: 0, y: "-100%" }}
           transition={{ duration: 0.65, ease: [0.76, 0, 0.24, 1] }}
-          className="fixed inset-0 z-[100] bg-[#121212] flex flex-col justify-between p-8 sm:p-12 overflow-hidden"
+          className="fixed inset-0 z-[100] bg-background flex flex-col justify-between p-8 sm:p-12 overflow-hidden"
         >
-          <div className="flex items-center justify-between text-xs text-[#696969]">
+          <div className="flex items-center justify-between text-xs text-text-secondary">
             <span>AFY — Portfolio</span>
             <span>Bekasi, ID</span>
           </div>
@@ -42,7 +42,7 @@ export default function Preloader() {
               initial={{ opacity: 0, y: 16 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.5 }}
-              className="text-xs text-[#A8A8A8] mb-3"
+              className="text-xs text-text-secondary mb-3"
             >
               Software Engineer · AI-Assisted Development · Streamer
             </motion.p>
@@ -50,15 +50,15 @@ export default function Preloader() {
               initial={{ opacity: 0, y: 24 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.55, delay: 0.08 }}
-              className="font-display text-3xl sm:text-5xl md:text-6xl font-semibold tracking-tight text-[#E3E3E3]"
+              className="font-display text-3xl sm:text-5xl md:text-6xl font-semibold tracking-tight text-foreground"
             >
               Alif Fajdhan Yudhistiro
             </motion.h2>
           </div>
 
-          <div className="w-full h-px bg-[#3E3E3E] overflow-hidden">
+          <div className="w-full h-px bg-border-color overflow-hidden">
             <motion.div
-              className="h-full bg-[#E3E3E3]"
+              className="h-full bg-foreground"
               initial={{ width: "0%" }}
               animate={{ width: "100%" }}
               transition={{ duration: 0.95, ease: "easeInOut" }}
